@@ -1,0 +1,1812 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="theme-color" content="#07332f">
+<meta name="description" content="لعبة تعليمية تفاعلية بالعربية لتلاميذ الثانية بكالوريا: نظام الحماية والاستغلال الاستعماري بالمغرب، مساهمة المغاربة في الحرب العالمية الثانية، سقوط الإمبراطورية العثمانية والانتداب بالمشرق، والقضية الفلسطينية. مهام، اختبارات، تصحيح فوري، امتحان نهائي وشهادة.">
+<title>قافلة الذاكرة | المغرب والمشرق العربي تحت الاستعمار</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%2307332f'/><path d='M50 6 61.5 27.2 84.7 25.4 72.2 46.6 88.1 65.1 63.6 67.3 61.4 91.8 44.3 74.3 24.6 88.2 25.7 64.2 3.6 52.6 23.7 39.6 17.4 16.2 39.3 25.1Z' fill='%23e5b84b' opacity='.96'/><circle cx='50' cy='50' r='17' fill='%23a9443e'/></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&family=Noto+Kufi+Arabic:wght@500;600;700&family=Scheherazade+New:wght@600;700&family=Amiri+Quran&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+tailwind.config = {
+  theme: {
+    extend: {
+      colors: {
+        forest: {950:'#052825',900:'#07332f',800:'#0b423c',700:'#10534b'},
+        parchment: {50:'#fdf8e9',100:'#f6ecd8',200:'#e7d6b6'},
+        terra: {DEFAULT:'#bd6338', dark:'#93452a'},
+        gold: {DEFAULT:'#e0b84a', soft:'#f6df9d'},
+        ink: '#1d2622'
+      },
+      fontFamily: {
+        kufi: ['"Noto Kufi Arabic"','sans-serif'],
+        body: ['"IBM Plex Sans Arabic"','sans-serif'],
+        serifar: ['"Scheherazade New"','serif']
+      },
+      boxShadow: {
+        'card': '0 18px 45px -28px rgba(42,25,12,.62)',
+        'pop': '0 12px 26px -14px rgba(7,51,47,.75)'
+      }
+    }
+  }
+}
+</script>
+<style>
+html{scroll-behavior:smooth;-webkit-tap-highlight-color:transparent}
+body{font-family:'IBM Plex Sans Arabic',sans-serif;background:#efe3cd;color:#1d2622;overflow-x:hidden}
+.font-kufi{font-family:'Noto Kufi Arabic',sans-serif;letter-spacing:-.015em}
+.font-serifar{font-family:'Scheherazade New',serif}
+.bg-weave{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='88' height='88' viewBox='0 0 88 88'%3E%3Cg fill='none' stroke='%237d5a2f' stroke-opacity='.12' stroke-width='1'%3E%3Cpath d='M44 2 86 44 44 86 2 44Z'/>%3Cpath d='M44 13 75 44 44 75 13 44Z'/>%3Ccircle cx='44' cy='44' r='13'/>%3Cpath d='M44 0V88M0 44H88M13 13 75 75M75 13 13 75'/>%3C/g%3E%3C/svg%3E");background-size:88px 88px}
+.dotted{background-image:radial-gradient(rgba(224,184,74,.42) 1.15px,transparent 1.15px);background-size:9px 9px}
+.screen{animation:fadeUp .48s cubic-bezier(.2,.8,.25,1) both}
+@keyframes fadeUp{from{opacity:0;transform:translateY(13px) scale(.988)}to{opacity:1;transform:none}}
+@keyframes floaty{0%,100%{transform:translateY(0) rotate(-1deg)}50%{transform:translateY(-10px) rotate(1.5deg)}}
+@keyframes spinSlow{to{transform:rotate(360deg)}}
+@keyframes twinkle{0%,100%{opacity:.35;transform:scale(.75)}50%{opacity:1;transform:scale(1.18)}}
+@keyframes shake{0%,100%{transform:translateX(0)}18%{transform:translateX(-8px)}36%{transform:translateX(7px)}54%{transform:translateX(-5px)}72%{transform:translateX(4px)}}
+@keyframes pop{0%{opacity:0;transform:scale(.55) rotate(-16deg)}70%{transform:scale(1.14) rotate(5deg)}100%{opacity:1;transform:scale(1) rotate(0)}}
+@keyframes confettiFall{0%{transform:translate3d(0,-12vh,0) rotate(0);opacity:1}100%{transform:translate3d(var(--dx),108vh,0) rotate(760deg);opacity:.12}}
+@keyframes pulseDot{0%,100%{box-shadow:0 0 0 0 rgba(224,184,74,.55)}70%{box-shadow:0 0 0 13px rgba(224,184,74,0)}}
+@keyframes dashMove{to{stroke-dashoffset:-28}}
+@keyframes glow{0%,100%{box-shadow:0 0 0 0 rgba(224,184,74,.1)}50%{box-shadow:0 0 0 7px rgba(224,184,74,.42)}}
+.floaty{animation:floaty 7s ease-in-out infinite}
+.compass-needle{animation:spinSlow 19s linear infinite;transform-origin:center;transform-box:fill-box}
+.twinkle{animation:twinkle 3.4s ease-in-out infinite}
+.shake{animation:shake .42s both}
+.pop{animation:pop .62s cubic-bezier(.16,1.35,.4,1) both}
+.pulse-dot{animation:pulseDot 2.1s ease-out infinite}
+.route-dash{stroke-dasharray:7 7;animation:dashMove 1.15s linear infinite}
+.hint-glow{animation:glow 1s ease-in-out 2;border-color:#d6a93e!important;background:#fff3b8!important}
+.confetti-piece{position:absolute;top:-8vh;display:block;border-radius:2px;animation:confettiFall var(--dur) cubic-bezier(.15,.62,.55,1) forwards;will-change:transform}
+.station-card{transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease}
+.station-card:hover{transform:translateY(-4px);box-shadow:0 24px 48px -30px rgba(54,35,14,.58)}
+.opt{display:flex;align-items:center;gap:.72rem;width:100%;text-align:right;border:1.5px solid #d8c795;background:#fffaf0;border-radius:1.05rem;padding:.68rem .72rem;transition:transform .18s ease,border-color .18s,background .18s,box-shadow .18s;min-height:3.25rem}
+.opt:hover:not(:disabled){transform:translateY(-2px);border-color:#ad713b;box-shadow:0 9px 18px -15px rgba(91,55,22,.75);background:#fff6dc}
+.opt:disabled{cursor:default}
+.opt .letter{display:grid;place-items:center;flex:0 0 auto;width:2rem;height:2rem;border-radius:999px;background:#efe1bf;color:#6f4a22;font-weight:700;font-size:.78rem;transition:.18s}
+.opt.correct{border-color:#177a49!important;background:#e3f6e9!important;box-shadow:0 0 0 1px #177a49 inset}
+.opt.correct .letter{background:#177a49;color:#fff}
+.opt.wrong{border-color:#b73535!important;background:#fbe7e4!important;box-shadow:0 0 0 1px #b73535 inset}
+.opt.wrong .letter{background:#b73535;color:#fff}
+.opt.dim{opacity:.42}
+.opt.selected{border-color:#0f5e57!important;background:#dff3ee!important;box-shadow:0 0 0 1.5px #0f5e57 inset}
+.opt.selected .letter{background:#0f5e57;color:#fff}
+.mini-choice{transition:transform .16s ease,background .16s,border-color .16s}
+.mini-choice:hover:not(:disabled){transform:translateY(-2px)}
+.match-btn{transition:transform .16s ease,background .16s,border-color .16s}
+.match-btn:hover:not(:disabled){transform:translateY(-2px)}
+.match-btn.selected{border-color:#b0692f!important;background:#ffedb0!important;box-shadow:0 0 0 2px rgba(176,105,47,.28)}
+.match-btn.matched{border-color:#177a49!important;background:#ddf5e5!important;color:#14532d}
+.timeline-btn{transition:transform .16s,background .16s}
+.timeline-btn:hover:not(:disabled){transform:scale(1.018)}
+.progress-track{position:relative;overflow:hidden;height:.55rem;border-radius:999px;background:rgba(113,78,35,.16)}
+.progress-fill{height:100%;border-radius:inherit;background:linear-gradient(90deg,#bd6338,#e0b84a);transition:width .42s cubic-bezier(.25,.9,.25,1)}
+.chip{display:inline-flex;align-items:center;gap:.35rem;border-radius:999px;border:1px solid rgba(92,62,28,.2);background:rgba(255,252,242,.76);padding:.3rem .62rem;font-size:.7rem;font-weight:600}
+.seal-ring{border:2px dashed rgba(224,184,74,.72)}
+.no-scrollbar::-webkit-scrollbar{display:none}
+.no-scrollbar{scrollbar-width:none}
+::-webkit-scrollbar{width:7px;height:7px}
+::-webkit-scrollbar-track{background:#eadfc9}
+::-webkit-scrollbar-thumb{background:#b9975c;border-radius:99px}
+button:focus-visible,input:focus-visible,[tabindex]:focus-visible{outline:3px solid #e0b84a;outline-offset:3px;border-radius:.8rem}
+details>summary{cursor:pointer;list-style:none}
+details>summary::-webkit-details-marker{display:none}
+details[open] .chev{transform:rotate(180deg)}
+.chev{transition:transform .25s ease}
+@media (prefers-reduced-motion: reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+@page{size:A4 landscape;margin:7mm}
+@media print{
+  body{background:#fff!important}
+  body *{visibility:hidden!important}
+  #certificate,#certificate *{visibility:visible!important}
+  #certificate{position:fixed!important;inset:5mm!important;width:auto!important;max-width:none!important;margin:0!important;box-shadow:none!important;break-inside:avoid}
+  .no-print{display:none!important}
+}
+::selection{background:#e0b84a;color:#07332f}
+</style>
+</head>
+<body class="min-h-screen antialiased">
+<div class="pointer-events-none fixed inset-0 z-0 bg-weave opacity-90" aria-hidden="true"></div>
+<div class="pointer-events-none fixed -top-40 -right-40 z-0 h-[32rem] w-[32rem] rounded-full bg-[#d9b96b]/20 blur-3xl" aria-hidden="true"></div>
+<div class="pointer-events-none fixed -bottom-44 -left-44 z-0 h-[34rem] w-[34rem] rounded-full bg-[#0f5e57]/15 blur-3xl" aria-hidden="true"></div>
+
+<header class="no-print sticky top-0 z-40 border-b border-[#c9a968]/45 bg-[#fdf7e7]/90 backdrop-blur-2xl" aria-label="الشريط العلوي">
+ <div class="mx-auto flex h-16 max-w-7xl items-center justify-between gap-2 px-3 sm:px-5 lg:px-7">
+  <button id="home-btn" class="group flex min-w-0 items-center gap-2.5 text-right" aria-label="العودة إلى الشاشة الرئيسية">
+   <svg viewBox="0 0 100 100" class="h-11 w-11 flex-none transition-transform duration-500 group-hover:rotate-[72deg]" aria-hidden="true"><path d="M50 4 62 27.3 86.5 25.2 73.3 46.8 90.2 65.8 64.8 68.1 62.6 93.6 44.5 75.6 24.1 89.9 25.2 64.9 2.3 52.9 23.6 39.7 17 15.6 39.4 25.1Z" fill="#0b423c" stroke="#d6ad45" stroke-width="2.4"/><circle cx="50" cy="50" r="17.5" fill="#bd6338"/><path d="M50 34.5 54.6 48.2 66.4 50.1 54.6 53.1 50 66.4 45.3 53.1 33.6 50.1 45.3 48.2Z" fill="#f4d778"/></svg>
+   <span class="min-w-0"><strong class="font-kufi block text-[.98rem] leading-tight text-forest-900 sm:text-[1.08rem]">قافلةُ الذاكرة</strong><small class="hidden text-[.64rem] font-semibold text-terra-dark sm:block">الثانية باكالوريا · التاريخ · الوحدة الأولى</small></span>
+  </button>
+  <div class="flex items-center gap-1.5 sm:gap-2">
+   <div id="header-total" class="hidden items-center gap-2 rounded-full border border-[#cbb06f]/50 bg-white/75 py-1.5 pe-3 ps-2 text-xs font-bold text-forest-900 shadow-sm sm:flex" title="رصيد نقاط الرحلة">
+    <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m12 2 2.9 6.6 7.1.6-5.4 4.7 1.8 7-6.4-3.8-6.4 3.8 1.8-7L2 9.2l7.1-.6Z"/></svg>
+    <span id="header-points">0 نقطة</span>
+   </div>
+   <button id="library-top" class="flex h-11 items-center gap-2 rounded-full border border-transparent px-2.5 text-forest-900 transition hover:border-[#cbb06f]/50 hover:bg-white/80 sm:px-3.5" aria-label="افتح مكتبة ملخصات الدروس" title="مكتبة الدروس">
+    <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2Z"/></svg>
+    <span class="hidden text-xs font-bold sm:inline">الدُّروس</span>
+   </button>
+   <button id="sound-toggle" class="grid h-11 w-11 place-items-center rounded-full border border-transparent text-forest-900 transition hover:border-[#cbb06f]/50 hover:bg-white/80" aria-label="اكتم المؤثرات الصوتية" aria-pressed="true" title="الصوت"></button>
+  </div>
+ </div>
+</header>
+
+<main class="relative z-10 mx-auto max-w-7xl px-3 pb-4 sm:px-5 lg:px-7" aria-label="محتوى اللعبة">
+
+<!-- ═══════════ الشاشة الرئيسية ═══════════ -->
+<section id="screen-home" class="screen pb-6 pt-4 sm:pt-6 lg:pt-7" aria-label="الشاشة الرئيسية">
+ <div class="grid items-center gap-7 lg:grid-cols-12 lg:gap-9">
+  <div class="text-center lg:col-span-6 lg:text-right">
+   <div class="inline-flex items-center gap-2 rounded-full border border-terra/30 bg-[#fff8e7]/90 py-1.5 pe-3.5 ps-2 shadow-sm">
+    <span class="pulse-dot h-2.5 w-2.5 rounded-full bg-terra" aria-hidden="true"></span>
+    <span class="text-[.68rem] font-extrabold text-terra-dark sm:text-[.75rem]">لعبة مراجعة تفاعلية · وفق محاور المقرر الوطني</span>
+   </div>
+   <h1 class="mt-4 font-kufi text-[2.45rem] font-bold leading-[1.32] text-forest-900 sm:text-[3.55rem] sm:leading-[1.22] lg:text-[3.28rem] xl:text-[3.72rem]">
+     عِشْ تاريخَ<br class="hidden sm:inline">
+     <span class="relative inline-block text-terra-dark">المَغرب والمَشرق
+      <svg viewBox="0 0 330 15" class="absolute -bottom-1 right-0 h-2.5 w-full sm:-bottom-1.5" preserveAspectRatio="none" aria-hidden="true"><path d="M2 10.5 C70 1.2 111 13.1 166 6.6 C229 -.5 275 11.4 328 3.6" fill="none" stroke="#d6ad45" stroke-width="6.2" stroke-linecap="round" opacity=".92"/></svg>
+     </span>
+   </h1>
+   <p class="mx-auto mt-5 max-w-xl text-[1.02rem] font-medium leading-8 text-[#4b3c2c] sm:text-lg lg:mx-0">قُدْ قافلة المعرفة عبر <strong class="text-forest-800">أربع محطات</strong>: من معاهدة فاس 1912 إلى قرار التقسيم 1947، ثم واجه <strong class="text-terra-dark">الامتحان النهائي</strong> واحصل على شهادتك.</p>
+
+   <div class="mx-auto mt-5 max-w-xl rounded-2xl border border-[#c9a968]/40 bg-white/75 p-2.5 shadow-card backdrop-blur sm:p-3 lg:mx-0" aria-label="إعداد الرحلة">
+    <label for="player-name" class="mb-1.5 block px-1 text-right text-[.68rem] font-extrabold text-forest-900">اسم الرحّالة / التلميذ(ة) <span class="font-medium text-stone-500">— اختياري</span></label>
+    <div class="flex flex-col gap-2 sm:flex-row">
+     <input id="player-name" maxlength="24" autocomplete="off" class="h-12 flex-1 rounded-xl border border-[#cbb271]/55 bg-[#fffaf0] px-3.5 text-center text-sm font-bold text-ink placeholder:text-stone-400 focus:border-forest-700 sm:text-right" placeholder="مثال: سلمى، يوسف…" aria-label="اسم اللاعب أو اللاعبة">
+     <button id="start-btn" class="group flex h-12 items-center justify-center gap-2.5 rounded-xl bg-forest-900 px-5 font-kufi text-sm font-bold text-parchment-50 shadow-pop transition hover:bg-forest-700 active:scale-[.98]" aria-label="ابدأ رحلة المحطات">
+      <span id="start-label">ابدأ الرحلة</span>
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" class="transition-transform duration-300 group-hover:-translate-x-1.5" aria-hidden="true"><path d="M19 12H5"/><path d="m12 19-7-7 7-7"/></svg>
+     </button>
+    </div>
+   </div>
+
+   <div class="mt-3 flex flex-wrap items-center justify-center gap-2 lg:justify-start">
+    <button id="speed-home" class="flex h-11 items-center gap-2 rounded-full border border-[#a9443e]/30 bg-[#fff3e8] px-4 text-xs font-extrabold text-[#8f302d] transition hover:-translate-y-0.5 hover:bg-[#ffe6d6]" aria-label="ابدأ تحدي السرعة بثلاث محاولات">
+     <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2 4.8 13.4h6.3L10.7 22 19.4 10.7h-6.5L13 2Z"/></svg>
+     عاصفة الامتحان · 3 محاولات
+    </button>
+    <button id="library-home" class="flex h-11 items-center gap-2 rounded-full border border-forest-900/20 bg-transparent px-4 text-xs font-extrabold text-forest-900 transition hover:-translate-y-0.5 hover:bg-white/70" aria-label="افتح مكتبة الملخصات والجداول">
+     <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 4.5A2.5 2.5 0 0 1 5 2h6.5v17H5a2.5 2.5 0 0 0-2.5 2.5Z"/><path d="M21.5 4.5A2.5 2.5 0 0 0 19 2h-6.5v17H19a2.5 2.5 0 0 1 2.5 2.5Z"/></svg>
+     مكتبة الملخصات
+    </button>
+   </div>
+   <p id="home-save" class="mt-2.5 min-h-[1.1rem] text-[.7rem] font-semibold text-stone-600" aria-live="polite"></p>
+  </div>
+
+  <!-- لوحة فنية: باب مغربي وبوصلة -->
+  <div class="lg:col-span-6" aria-hidden="true">
+   <div class="relative mx-auto max-w-[535px]">
+    <div class="absolute -inset-2.5 rotate-[1.6deg] rounded-[2.1rem] bg-gradient-to-br from-gold/55 via-terra/25 to-forest-800/30 sm:-inset-3.5"></div>
+    <div class="relative overflow-hidden rounded-[1.9rem] border border-gold/40 bg-forest-950 p-3.5 text-parchment-100 shadow-2xl sm:p-5">
+     <div class="absolute inset-0 dotted opacity-70"></div>
+     <div class="relative z-[1] flex items-center justify-between border-b border-gold/20 pb-2.5">
+      <span class="font-kufi text-[.68rem] font-bold tracking-wide sm:text-[.72rem]">المَتْحَفُ التَّفَاعُلِيّ</span>
+      <span class="rounded-full border border-gold/30 bg-black/20 px-2.5 py-1 text-[.59rem] font-bold text-gold-soft sm:text-[.64rem]">الوحدة 1 · التاريخ</span>
+     </div>
+     <div class="relative z-[1] mt-2.5 h-[258px] sm:h-[296px]">
+      <svg viewBox="0 0 360 330" class="absolute inset-0 h-full w-full" role="img" aria-label="قوس مغربي تتوسطه بوصلة ونجوم مذهبة">
+       <defs>
+        <radialGradient id="archGlow" cx="50%" cy="24%" r="72%"><stop offset="0%" stop-color="#174d45"/><stop offset="62%" stop-color="#092e2c"/><stop offset="100%" stop-color="#031b1b"/></radialGradient>
+        <linearGradient id="goldLine" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f4d778"/><stop offset="1" stop-color="#ad7432"/></linearGradient>
+       </defs>
+       <path d="M24 326V157C24 62.5 103.5 13.5 180 13.5S336 62.5 336 157V326Z" fill="url(#archGlow)" stroke="url(#goldLine)" stroke-width="3.6"/>
+       <path d="M39.5 326V159.5C39.5 76 108.7 29.2 180 29.2S320.5 76 320.5 159.5V326" fill="none" stroke="#e0b84a" stroke-opacity=".24" stroke-width="1.15" stroke-dasharray="3.5 4.5"/>
+       <g fill="#f3d476">
+        <circle class="twinkle" cx="82" cy="91" r="3.4" style="animation-delay:.2s"/><circle class="twinkle" cx="124" cy="57" r="2.25" style="animation-delay:1.15s"/><circle class="twinkle" cx="239" cy="55" r="2.75" style="animation-delay:.72s"/><circle class="twinkle" cx="285" cy="99" r="3.7" style="animation-delay:1.65s"/><circle class="twinkle" cx="180" cy="43.5" r="2.2" style="animation-delay:.45s"/>
+       </g>
+       <path d="M253.5 62.2a24.6 24.6 0 1 0 19.7 39.3A19.6 19.6 0 0 1 253.5 62.2Z" fill="#eed06b" opacity=".94"/>
+       <!-- أفق مدينة -->
+       <g fill="#061d1d" stroke="#c99a42" stroke-opacity=".62" stroke-width="1.35">
+        <path d="M48 326v-82h34v-28h10.5v-13.5h6.6V222H109.6V326Z"/>
+        <path d="M104.5 326v-57.5h30.5v-19.2c0-15.6 11.8-24.4 22.3-24.4s22.3 8.8 22.3 24.4v19.2h31.8V326Z"/>
+        <path d="M224.6 326v-91.5h13.7v-17.8h7.4v-14.3h5.7v14.3h7.4v17.8h15.7V326Z"/>
+        <path d="M275 326v-63h37.2v63Z"/>
+       </g>
+       <path d="M57 326c31.5-35.3 70.2-37.2 105.3-16.4 39.5 23.4 82.7-26.3 150.2-7.1" fill="none" stroke="#d9ad48" stroke-width="2.4" stroke-opacity=".66" stroke-dasharray="5.5 5"/>
+       <!-- بوصلة -->
+       <g>
+        <circle cx="180" cy="139" r="59" fill="#0b3432" fill-opacity=".9" stroke="#e0b84a" stroke-width="2.1"/>
+        <circle cx="180" cy="139" r="48.5" fill="none" stroke="#e0b84a" stroke-opacity=".26" stroke-width=".75"/>
+        <g stroke="#e0b84a" stroke-opacity=".58" stroke-width="1.15"><path d="M180 82.5V96M180 182v13.5M123.5 139H137M223 139h13.5"/></g>
+        <g class="compass-needle">
+         <path d="M180 96.5 190.4 139.5 180 131.7 169.6 139.5Z" fill="#e7bd4b" opacity=".98"/>
+         <path d="M180 181.5 169.6 138.5 180 146.4 190.4 138.5Z" fill="#b8413b" opacity=".96"/>
+        </g>
+        <circle cx="180" cy="139" r="7.4" fill="#f2d06b"/><circle cx="180" cy="139" r="3" fill="#07332f"/>
+        <text x="180" y="76.2" fill="#efd078" font-size="8.5" text-anchor="middle" font-weight="700">ش</text>
+       </g>
+      </svg>
+      <span class="floaty absolute right-[1.5%] top-[17%] rounded-lg border border-gold/45 bg-[#f8e9b9] px-2 py-1.5 text-[.61rem] font-black text-forest-950 shadow-lg sm:text-[.67rem]" style="animation-delay:.35s">فاس · 1912</span>
+      <span class="floaty absolute left-[.5%] top-[34%] rounded-lg border border-gold/45 bg-[#f8e9b9] px-2 py-1.5 text-[.61rem] font-black text-forest-950 shadow-lg sm:text-[.67rem]" style="animation-delay:1.7s">أنفا · 1943</span>
+      <span class="floaty absolute bottom-[31%] right-[4%] rounded-lg border border-gold/45 bg-[#f8e9b9] px-2 py-1.5 text-[.61rem] font-black text-forest-950 shadow-lg sm:text-[.67rem]" style="animation-delay:2.55s">سان ريمو · 1920</span>
+      <span class="floaty absolute bottom-[17.5%] left-[5%] rounded-lg border border-gold/45 bg-[#f8e9b9] px-2 py-1.5 text-[.61rem] font-black text-forest-950 shadow-lg sm:text-[.67rem]" style="animation-delay:.95s">القرار 181 · 1947</span>
+     </div>
+     <div class="relative z-[1] flex items-center justify-between border-t border-gold/20 pt-2.5">
+      <div><strong class="block text-[.72rem] text-gold-soft sm:text-[.78rem]">مهمتك: أنقذ ذاكرة المقرر</strong><small class="text-[.57rem] text-parchment-200 sm:text-[.63rem]">4 مهام · 24 سؤال محطة · امتحان من 12</small></div>
+      <span class="grid h-10 w-10 place-items-center rounded-full bg-gold font-kufi text-base font-black text-forest-950 sm:h-11 sm:w-11">؟</span>
+     </div>
+    </div>
+   </div>
+  </div>
+ </div>
+
+ <div class="mt-6 grid grid-cols-2 gap-2 sm:mt-7 sm:gap-2.5 md:grid-cols-4" aria-label="محاور اللعبة الأربعة" id="home-axes"></div>
+ <p class="mt-3 text-center text-[.68rem] font-semibold text-[#5d4932] sm:text-[.72rem]">تصحيح فوري · شروح لكل جواب · حفظ تلقائي للتقدم على هذا الجهاز · صالحة للهاتف والحاسوب</p>
+</section>
+
+<!-- ═══════════ خريطة الرحلة ═══════════ -->
+<section id="screen-map" class="screen pb-7 pt-4 sm:pt-6" hidden aria-label="خريطة محطات الرحلة">
+ <div class="mb-4 flex flex-wrap items-end justify-between gap-3 sm:mb-5">
+  <div>
+   <p class="text-[.68rem] font-extrabold uppercase tracking-[.16em] text-terra-dark sm:text-xs">لوحة القافلة · اختر محطتك</p>
+   <h2 class="mt-1.5 font-kufi text-2xl font-bold text-forest-950 sm:text-4xl">محطاتُ المَغرب والمَشرق</h2>
+  </div>
+  <button id="reset-open" class="flex h-10 items-center gap-2 rounded-full border border-red-900/15 bg-white/60 px-3.5 text-[.68rem] font-extrabold text-red-900 transition hover:bg-red-50 sm:text-xs" aria-label="امسح كل التقدم المحفوظ">
+   <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6h18"/><path d="M8 6V4h8v2"/><path d="m6.5 6 .8 14.2h9.4L17.5 6"/><path d="M10 10.5v6M14 10.5v6"/></svg>
+   مسح التقدم
+  </button>
+ </div>
+
+ <div class="grid gap-4 lg:grid-cols-12 lg:gap-5">
+  <div id="station-list" class="space-y-3 lg:col-span-8" aria-live="polite" aria-label="قائمة المحطات الأربع"></div>
+
+  <aside class="space-y-3.5 lg:col-span-4" aria-label="لوحة الإنجاز والاختبارات">
+   <div class="rounded-3xl border border-gold/30 bg-forest-950 p-4 text-parchment-100 shadow-pop sm:p-5">
+    <div class="flex items-center justify-between">
+     <span class="text-[.68rem] font-bold text-gold-soft">رُتْبَتُك في القافلة</span>
+     <span id="rank-stars" class="rounded-full bg-white/10 px-2.5 py-1 text-[.65rem] font-extrabold">0 / 12 نجمة</span>
+    </div>
+    <h3 id="rank-name" class="mt-2 font-kufi text-xl font-bold sm:text-2xl">رحّالة مبتدئ</h3>
+    <p id="rank-next" class="mt-1 text-[.68rem] leading-5 text-parchment-200">أنجز أول محطة لتنال وسامك.</p>
+    <div class="mt-3 flex items-center gap-3.5">
+     <svg viewBox="0 0 120 120" class="h-[5.6rem] w-[5.6rem] flex-none -rotate-90" role="img" aria-label="نسبة تقدم الرحلة">
+      <circle cx="60" cy="60" r="50" stroke="rgba(246,223,157,.13)" stroke-width="10.5" fill="none"/>
+      <circle id="ring-progress" cx="60" cy="60" r="50" stroke="#e0b84a" stroke-width="10.5" fill="none" stroke-linecap="round" stroke-dasharray="314.159" stroke-dashoffset="314.159" class="transition-all duration-700"/>
+     </svg>
+     <div class="min-w-0 flex-1">
+      <strong id="ring-label" class="block font-kufi text-lg leading-none">0%</strong>
+      <span class="mt-1 block text-[.62rem] text-parchment-200">من مسار الإتقان (4 محطات + الامتحان)</span>
+      <div class="mt-2 grid grid-cols-2 gap-1.5 text-center text-[.65rem]">
+       <span class="rounded-lg bg-white/10 py-1.5"><b id="side-points">0</b><br>نقطة</span>
+       <span class="rounded-lg bg-white/10 py-1.5"><b id="side-done">0/4</b><br>محطة</span>
+      </div>
+     </div>
+    </div>
+   </div>
+
+   <div id="final-card"></div>
+
+   <button id="speed-start-map" class="group flex w-full items-center gap-3 rounded-2xl border border-[#a9443e]/25 bg-[#fff4e9] p-3 text-right transition hover:-translate-y-0.5 hover:shadow-card" aria-label="ابدأ تحدي عاصفة الامتحان">
+    <span class="grid h-11 w-11 flex-none place-items-center rounded-xl bg-[#a9443e] text-white transition-transform group-hover:rotate-12"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2 4.8 13.4h6.3L10.7 22 19.4 10.7h-6.5L13 2Z"/></svg></span>
+    <span class="min-w-0 flex-1"><strong class="block text-xs text-[#762522] sm:text-[.8rem]">عاصفة الامتحان · وضع السرعة</strong><small id="speed-best-map" class="mt-0.5 block text-[.63rem] font-semibold text-stone-600">12 سؤالا · 20 ثانية · 3 محاولات</small></span>
+    <svg class="flex-none text-[#762522] transition-transform group-hover:-translate-x-1" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5"/><path d="m12 19-7-7 7-7"/></svg>
+   </button>
+
+   <div class="grid grid-cols-2 gap-2">
+    <button id="review-open" class="rounded-2xl border border-[#c9a968]/45 bg-white/75 px-2.5 py-2.5 text-[.67rem] font-extrabold text-forest-950 transition hover:bg-white sm:text-[.7rem]" aria-label="راجع الأسئلة التي أخطأت فيها">مراجعة الأخطاء <span id="mistake-count" class="ms-0.5 inline-grid h-5 min-w-5 place-items-center rounded-full bg-terra px-1 text-[.62rem] text-white">0</span></button>
+    <button id="library-open-map" class="rounded-2xl border border-[#c9a968]/45 bg-white/75 px-2.5 py-2.5 text-[.67rem] font-extrabold text-forest-950 transition hover:bg-white sm:text-[.7rem]" aria-label="افتح مكتبة الملخصات">مكتبة الدّروس</button>
+   </div>
+
+   <div class="rounded-2xl border border-[#c9a968]/30 bg-[#fbf3df]/80 p-3 text-[.65rem] leading-5 text-[#54412c]">
+    <strong class="text-forest-950">منهجية الامتحان الوطني:</strong> حدّد الإطار الزمني والمكاني، استخرج الفكرة من الوثيقة، ثم اربط السبب بالنتيجة بجمل دقيقة ومصطلحات تاريخية.
+   </div>
+  </aside>
+ </div>
+</section>
+
+<!-- ═══════════ بطاقة الدرس ═══════════ -->
+<section id="screen-brief" class="screen pb-7 pt-4 sm:pt-6" hidden aria-label="بطاقة الدرس قبل التحدي">
+ <div id="brief-content" class="mx-auto max-w-6xl"></div>
+</section>
+
+<!-- ═══════════ المهمة التفاعلية ═══════════ -->
+<section id="screen-mini" class="screen pb-7 pt-4 sm:pt-6" hidden aria-label="المهمة التفاعلية">
+ <div class="mx-auto max-w-4xl">
+  <div class="mb-3 flex items-center justify-between gap-2">
+   <button id="mini-quit" class="flex h-10 items-center gap-1.5 rounded-full border border-[#b99a5d]/35 bg-white/70 px-3 text-[.68rem] font-extrabold text-forest-950 transition hover:bg-white" aria-label="غادر المهمة وعُد إلى بطاقة الدرس">
+    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+    الدرس
+   </button>
+   <button id="mini-skip" class="h-10 rounded-full px-3 text-[.67rem] font-extrabold text-terra-dark underline decoration-dotted underline-offset-4 transition hover:bg-white/60" aria-label="تجاوز المهمة وانتقل إلى الاختبار بصفر نقطة مهمة">تجاوز المهمة · 0 نقطة</button>
+  </div>
+  <div class="rounded-[1.7rem] border border-[#c9a968]/50 bg-[#fffaf0]/95 p-4 shadow-card sm:p-6">
+   <div class="flex flex-wrap items-start justify-between gap-3 border-b border-dashed border-[#b99a5d]/45 pb-3.5">
+    <div class="min-w-0">
+     <p id="mini-kicker" class="text-[.66rem] font-extrabold text-terra-dark sm:text-[.72rem]">المهمة</p>
+     <h2 id="mini-title" class="mt-1 font-kufi text-xl font-bold text-forest-950 sm:text-2xl">—</h2>
+    </div>
+    <div class="rounded-2xl border border-gold/40 bg-[#fff4bd] px-3.5 py-2 text-center" aria-live="polite">
+     <span id="mini-score" class="block font-kufi text-lg font-black text-[#6c4815]">0</span>
+     <small class="text-[.58rem] font-bold text-[#6c4815]">نقطة مهمة</small>
+    </div>
+   </div>
+   <div class="mt-3.5">
+    <div class="mb-1.5 flex items-center justify-between text-[.63rem] font-bold text-stone-600"><span id="mini-progress-label">التقدم</span><span id="mini-max-label">من 150</span></div>
+    <div class="progress-track" aria-hidden="true"><div id="mini-progress" class="progress-fill" style="width:0%"></div></div>
+   </div>
+   <div id="mini-body" class="mt-4" aria-live="polite"></div>
+  </div>
+ </div>
+</section>
+
+<!-- ═══════════ اختبار المحطة ═══════════ -->
+<section id="screen-quiz" class="screen pb-7 pt-4 sm:pt-6" hidden aria-label="اختبار المحطة">
+ <div class="mx-auto max-w-4xl">
+  <div class="mb-3 flex items-center justify-between gap-2">
+   <button id="quiz-quit" class="flex h-10 items-center gap-1.5 rounded-full border border-[#b99a5d]/35 bg-white/70 px-3 text-[.68rem] font-extrabold text-forest-950 transition hover:bg-white" aria-label="غادر الاختبار وعُد إلى الخريطة">
+    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+    الخريطة
+   </button>
+   <div class="flex items-center gap-1.5">
+    <span id="quiz-streak" class="flex h-10 items-center gap-1 rounded-full border border-orange-900/15 bg-[#fff0d9] px-2.5 text-[.68rem] font-black text-orange-900" title="سلسلة الإجابات الصحيحة المتتالية">🔥 <b>0</b></span>
+    <span class="flex h-10 items-center rounded-full border border-forest-900/15 bg-[#e8f4ef] px-2.5 text-[.68rem] font-black text-forest-900" aria-live="polite"><b id="quiz-score">0</b>&nbsp;نقطة</span>
+   </div>
+  </div>
+  <div class="rounded-[1.7rem] border border-[#c9a968]/50 bg-[#fffdf7]/95 p-4 shadow-card sm:p-6">
+   <div class="mb-3 flex flex-wrap items-center justify-between gap-2.5">
+    <div><p id="quiz-kicker" class="text-[.65rem] font-extrabold text-terra-dark sm:text-[.72rem]">اختبار المحطة</p></div>
+    <button id="lifeline-btn" class="flex h-9 items-center gap-1.5 rounded-full border border-violet-900/20 bg-violet-50 px-3 text-[.64rem] font-extrabold text-violet-950 transition hover:bg-violet-100 disabled:cursor-not-allowed disabled:opacity-40 sm:text-[.68rem]" aria-label="استبعد خيارين خاطئين، متاح مرة واحدة، ويخصم 25 نقطة من مكافأة الجواب الصحيح">
+     <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v18M3 12h18"/><circle cx="12" cy="12" r="8.5"/></svg>
+     استبعاد خيارين · مرة واحدة
+    </button>
+   </div>
+   <div class="mb-3.5">
+    <div class="mb-1.5 flex items-center justify-between text-[.65rem] font-bold text-stone-600"><span id="quiz-count">السؤال 1 من 6</span><span id="quiz-mini-chip">المهمة: 0</span></div>
+    <div class="progress-track" aria-hidden="true"><div id="quiz-progress" class="progress-fill" style="width:8%"></div></div>
+   </div>
+   <div id="quiz-body" aria-live="polite"></div>
+  </div>
+ </div>
+</section>
+
+<!-- ═══════════ نتيجة المحطة ═══════════ -->
+<section id="screen-result" class="screen pb-7 pt-5 sm:pt-8" hidden aria-label="نتيجة المحطة">
+ <div id="result-content" class="mx-auto max-w-4xl"></div>
+</section>
+
+<!-- ═══════════ الامتحان النهائي ═══════════ -->
+<section id="screen-final" class="screen pb-7 pt-4 sm:pt-6" hidden aria-label="الامتحان النهائي الشامل">
+ <div id="final-body" class="mx-auto max-w-6xl"></div>
+</section>
+
+<!-- ═══════════ نتيجة الامتحان النهائي ═══════════ -->
+<section id="screen-final-result" class="screen pb-7 pt-5 sm:pt-7" hidden aria-label="نتيجة الامتحان النهائي والشهادة">
+ <div id="final-result-content" class="mx-auto max-w-5xl"></div>
+</section>
+
+<!-- ═══════════ تحدي السرعة ═══════════ -->
+<section id="screen-speed" class="screen pb-7 pt-4 sm:pt-6" hidden aria-label="تحدي عاصفة الامتحان">
+ <div id="speed-body" class="mx-auto max-w-3xl"></div>
+</section>
+
+<!-- ═══════════ نهاية اللعبة / نهاية التحدي ═══════════ -->
+<section id="screen-gameover" class="screen pb-7 pt-7 sm:pt-12" hidden aria-label="نهاية تحدي السرعة">
+ <div id="gameover-content" class="mx-auto max-w-2xl"></div>
+</section>
+
+</main>
+
+<footer class="no-print relative z-10 mx-auto max-w-7xl px-5 pb-5 pt-1 text-center text-[.64rem] font-medium leading-5 text-[#5b4935] sm:text-[.69rem]">
+ <p>مورد مراجعة تفاعلي مستوحى من عناوين دروس التاريخ بالسنة الثانية بكالوريا · <a class="font-bold text-forest-800 underline decoration-dotted underline-offset-4" href="https://histgeo.net/fichiers/cours_fichiers/2bac.html" target="_blank" rel="noopener noreferrer">histgeo.net · عناوين 2BAC</a></p>
+ <p class="mt-0.5 opacity-90">عمل تعليمي مساند للمراجعة الذاتية، وليس وثيقة رسمية صادرة عن وزارة التربية الوطنية.</p>
+</footer>
+
+<!-- ═══════════ مكتبة الدروس ═══════════ -->
+<div id="library-modal" class="fixed inset-0 z-50 hidden items-end justify-center sm:items-center sm:p-5" role="dialog" aria-modal="true" aria-labelledby="library-title" aria-hidden="true">
+ <button class="absolute inset-0 cursor-default bg-[#071d1c]/75" data-close-library aria-label="أغلق المكتبة"></button>
+ <div class="relative max-h-[91dvh] w-full max-w-4xl overflow-y-auto rounded-t-3xl bg-[#fdf6e5] shadow-2xl sm:max-h-[86vh] sm:rounded-2xl">
+  <div class="sticky top-0 z-[1] flex items-center justify-between border-b border-[#d5bd8c]/50 bg-[#fdf6e5]/95 px-4 py-3.5 backdrop-blur sm:px-6">
+   <div><h3 id="library-title" class="font-kufi text-lg font-bold text-forest-950 sm:text-xl">مكتبة الدّروس · بطاقات للمراجعة</h3><p class="text-[.65rem] font-semibold text-terra-dark">اقرأ البطاقة ثم اختبر نفسك في المحطة</p></div>
+   <button id="library-close" class="grid h-11 w-11 flex-none place-items-center rounded-full border border-[#c9a968]/40 bg-white/70 text-forest-950 transition hover:rotate-90 hover:bg-white" aria-label="أغلق نافذة المكتبة">
+    <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg>
+   </button>
+  </div>
+  <div id="library-content" class="px-4 py-4 sm:px-6 sm:py-5"></div>
+ </div>
+</div>
+
+<!-- ═══════════ مراجعة الأخطاء ═══════════ -->
+<div id="review-modal" class="fixed inset-0 z-50 hidden items-end justify-center sm:items-center sm:p-5" role="dialog" aria-modal="true" aria-labelledby="review-title" aria-hidden="true">
+ <button class="absolute inset-0 cursor-default bg-[#071d1c]/75" data-close-review aria-label="أغلق مراجعة الأخطاء"></button>
+ <div class="relative max-h-[88dvh] w-full max-w-3xl overflow-y-auto rounded-t-3xl bg-[#fffaf0] shadow-2xl sm:max-h-[84vh] sm:rounded-2xl">
+  <div class="sticky top-0 flex items-center justify-between border-b border-dashed border-[#b99a5d]/45 bg-[#fffaf0]/95 px-4 py-3.5 backdrop-blur sm:px-5">
+   <div><h3 id="review-title" class="font-kufi text-lg font-bold text-forest-950">دفتر الأخطاء الذكي</h3><p class="text-[.65rem] font-semibold text-terra-dark">تُزال البطاقة تلقائيا عندما تجيب عنها إجابة صحيحة</p></div>
+   <button id="review-close" class="grid h-11 w-11 place-items-center rounded-full border border-[#c9a968]/40 bg-white/70 transition hover:rotate-90" aria-label="أغلق مراجعة الأخطاء"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></button>
+  </div>
+  <div id="review-content" class="px-4 py-4 sm:px-5"></div>
+ </div>
+</div>
+
+<!-- ═══════════ تأكيد المسح ═══════════ -->
+<div id="reset-modal" class="fixed inset-0 z-50 hidden items-end justify-center sm:items-center sm:p-5" role="dialog" aria-modal="true" aria-labelledby="reset-title" aria-hidden="true">
+ <button class="absolute inset-0 cursor-default bg-[#071d1c]/75" data-close-reset aria-label="إلغاء المسح"></button>
+ <div class="relative w-full max-w-md rounded-t-3xl bg-[#fff8e9] p-5 text-center shadow-2xl sm:rounded-2xl">
+  <div class="mx-auto grid h-14 w-14 place-items-center rounded-full bg-red-100 text-red-800"><svg width="27" height="27" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10.3 3.6 1.9 18a2 2 0 0 0 1.75 3h16.7a2 2 0 0 0 1.75-3L13.7 3.6a2 2 0 0 0-3.4 0Z"/><path d="M12 8v5M12 16.7h.01"/></svg></div>
+  <h3 id="reset-title" class="mt-3 font-kufi text-lg font-bold text-red-950">مسح كل التقدم؟</h3>
+  <p class="mt-1.5 text-xs leading-6 text-stone-600">ستُحذف النجوم وأفضل النتائج والامتحان النهائي ودفتر الأخطاء من هذا الجهاز نهائيا.</p>
+  <div class="mt-4 grid grid-cols-2 gap-2.5">
+   <button id="reset-cancel" class="h-11 rounded-xl border border-stone-300 bg-white font-extrabold text-stone-700 transition hover:bg-stone-50">تراجع</button>
+   <button id="reset-confirm" class="h-11 rounded-xl bg-red-800 font-extrabold text-white transition hover:bg-red-900">نعم، امسح</button>
+  </div>
+ </div>
+</div>
+
+<div id="toast" role="status" aria-live="polite" class="pointer-events-none fixed bottom-5 left-1/2 z-[70] hidden max-w-[92vw] -translate-x-1/2 rounded-2xl border border-gold/40 bg-forest-950/95 px-4 py-2.5 text-center text-xs font-bold text-parchment-50 shadow-2xl sm:text-[.8rem]"></div>
+<div id="confetti" class="pointer-events-none fixed inset-0 z-[60] overflow-hidden" aria-hidden="true"></div>
+
+<script>
+'use strict';
+
+/* ════════════════════════════════════════════════════════════
+   قافلة الذاكرة · محرك اللعبة والمحتوى
+   ════════════════════════════════════════════════════════════ */
+const $  = (id) => document.getElementById(id);
+const $$ = (sel, root=document) => Array.from(root.querySelectorAll(sel));
+
+/* ─────────── أيقونات ─────────── */
+const ICONS = {
+ protect: '<svg viewBox="0 0 24 24" width="27" height="27" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 20.5h17"/><path d="M5.5 20.5V9.2L12 3.7l6.5 5.5v11.3"/><path d="M9.2 20.5v-6.4h5.6v6.4"/><path d="M8.3 9.6h7.4"/></svg>',
+ war: '<svg viewBox="0 0 24 24" width="27" height="27" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="9" r="5.3"/><path d="m8.6 13.2-1.7 8 5.1-2.7 5.1 2.7-1.7-8"/><path d="m12 6.3.95 1.92 2.12.31-1.54 1.5.36 2.12L12 11.15l-1.9 1-.36-2.12-1.54-1.5 2.12-.31Z"/></svg>',
+ ottoman: '<svg viewBox="0 0 24 24" width="27" height="27" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.1 14.3A8.6 8.6 0 0 1 9.7 3.9a8.65 8.65 0 1 0 10.4 10.4Z"/><path d="m17.4 4.8.62 1.57 1.57.62-1.57.62-.62 1.57-.62-1.57-1.57-.62 1.57-.62Z"/></svg>',
+ palestine: '<svg viewBox="0 0 24 24" width="27" height="27" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.2 20.3h15.6"/><path d="M6.7 20.3v-8.2a5.3 5.3 0 0 1 10.6 0v8.2"/><path d="M12 6.6V3.4M10.3 3.4h3.4"/><path d="M9.3 20.3v-4.7a2.7 2.7 0 0 1 5.4 0v4.7"/></svg>'
+};
+
+const CLASSIFY_CATS = [
+ {id:'system',  label:'نظام الحماية والإدارة', hint:'من يملك القرار الفعلي؟'},
+ {id:'economy', label:'الاستغلال الاقتصادي', hint:'الأرض والمنجم والبنك والميناء'},
+ {id:'social',  label:'الآثار الاجتماعية والثقافية', hint:'الإنسان والمدينة واللغة والتعليم'}
+];
+
+/* ─────────── المحطات الأربع ─────────── */
+const CHAPTERS = [
+{
+ id:'protect', no:'1', short:'الحماية والاستغلال', period:'1912 – 1956',
+ title:'المغرب تحت نظام الحماية والاستغلال الاستعماري',
+ color:'#0f5e57', soft:'#d8eee7', icon:ICONS.protect,
+ focus:'معاهدة فاس، تقسيم المناطق، سلطة المقيم العام، الأرض والفوسفاط والبنك.',
+ objectives:['تفسير نظام الحماية وتمييزه عن الاستعمار المباشر','تحديد مظاهر الاستغلال الاقتصادي والاجتماعي','ربط ظهير 16 ماي 1930 بنشأة الحركة الوطنية'],
+ summary:[
+  'وُقّعت معاهدة فاس يوم 30 مارس 1912 بين السلطان مولاي عبد الحفيظ وفرنسا، وعُيّن هوبير ليوطي أول مقيم عام.',
+  'قُسّم المغرب إلى منطقة فرنسية وسطى وجنوبية، ومنطقة إسبانية في الشمال (الريف) والجنوب (طرفاية)، ومنطقة طنجة الدولية بنظامها الأساسي سنة 1923.',
+  'حافظت الحماية شكليا على السلطان والمخزن والسلطة الدينية، لكن المقيم العام احتكر فعليا الجيش والخارجية والمالية والأمن، وراقَب الإدارة عبر المراقبين والقواد والباشوات.',
+  'اقتصاديا: ظهير التحفيظ العقاري 1913، نزع أراضي الفلاحين وتوزيعها على المعمرين، استغلال فوسفاط خريبكة منذ 1921 وتأسيس المكتب الشريف للفوسفاط 1920، ومدّ السكك والموانئ لخدمة التصدير.',
+  'ماليا وضريبيا: هيمنة البنوك والشركات الفرنسية، والجمارك والضرائب في خدمة المتروبول لا في خدمة التنمية المحلية.',
+  'ظهير 16 ماي 1930 («الظهير البربري») حاول إخضاع القبائل الأمازيغية لمحاكم عرفية بدل الشرع، فأثار احتجاجا وطنيا واسعا ووحّد القوى الوطنية.'
+ ],
+ dates:[['30 مارس 1912','معاهدة فاس'],['1913','ظهير التحفيظ العقاري'],['1920','المكتب الشريف للفوسفاط'],['1923','النظام الأساسي لطنجة'],['16 ماي 1930','الظهير البربري'],['1956','نهاية الحماية']],
+ pitfall:'الحماية ليست استقلالا داخليا: السلطان رمز للسيادة الدينية والوطنية، أما القرار السياسي والعسكري والمالي فبيد المقيم العام. وطنجة لم تكن فرنسية بل منطقة دولية.',
+ miniTitle:'صنّف وثائق الحماية والاستغلال',
+ mini:{type:'classify', max:150, items:[
+   {text:'الإقامة العامة الفرنسية تحتكر الجيش والخارجية والمالية والأمن',cat:'system'},
+   {text:'السلطان والمخزن يحتفظان بسلطة دينية ورمزية تحت المراقبة',cat:'system'},
+   {text:'تقسيم البلاد: منطقة فرنسية، وإسبانية شمالا وجنوبا، وطنجة دولية',cat:'system'},
+   {text:'الظهير البربري 16 ماي 1930: محاكم عرفية للقبائل الأمازيغية',cat:'system'},
+   {text:'ظهير التحفيظ العقاري 1913 يسهّل انتقال الأراضي إلى المعمرين',cat:'economy'},
+   {text:'استغلال فوسفاط خريبكة وتأسيس المكتب الشريف للفوسفاط سنة 1920',cat:'economy'},
+   {text:'سكك حديدية وميناء الدار البيضاء لخدمة تصدير المواد الأولية',cat:'economy'},
+   {text:'هيمنة البنوك والجمارك والضرائب لفائدة الشركات الفرنسية',cat:'economy'},
+   {text:'نزع أراضي الفلاحين وتحوّل كثير منهم إلى عمال فقراء بالمدن والمناجم',cat:'social'},
+   {text:'مدن أوروبية جديدة بجوار المدن العتيقة، وتهميش العربية في الإدارة والتعليم',cat:'social'}
+ ]},
+ quiz:[
+  {id:'p1',q:'متى وُقّعت معاهدة فاس التي أسست نظام الحماية بالمغرب؟',options:['30 مارس 1912','16 ماي 1930','11 يناير 1944','2 نونبر 1917'],correct:0,why:'معاهدة فاس يوم 30 مارس 1912 هي الوثيقة المؤسسة للحماية الفرنسية، وعيّنت فرنسا مقيما عاما يمارس السلطة الفعلية.'},
+  {id:'p2',q:'من كان يملك السلطة الفعلية في نظام الحماية؟',options:['المقيم العام الفرنسي','السلطان المغربي وحده','برلمان مغربي منتخب','عصبة الأمم'],correct:0,why:'احتفظ السلطان بالرمزية الدينية والوطنية، بينما تحكم المقيم العام في الجيش والخارجية والمالية والأمن.'},
+  {id:'p3',q:'أي وضع خضعت له مناطق شمال المغرب وجنوبه؟',options:['الحماية الإسبانية','الحماية الفرنسية المباشرة','الانتداب البريطاني','الإدارة الدولية وحدها'],correct:0,why:'خصصت الاتفاقات الفرنسية–الإسبانية منطقة شمالية (الريف) وجنوبية (طرفاية) لإسبانيا، بينما جُعلت طنجة منطقة دولية.'},
+  {id:'p4',q:'ما الهدف العملي من ظهير التحفيظ العقاري سنة 1913؟',options:['تسهيل تسجيل الأراضي وانتقالها إلى المعمرين','إلغاء الضرائب على الفلاحين','تعميم التعليم العربي','استقلال القضاء المغربي'],correct:0,why:'سهّل الظهير تسجيل الملكية وفق مسطرة حديثة، فاستُعمل لانتزاع أراضي القبائل والفلاحين وتفويتها للمعمرين.'},
+  {id:'p5',q:'ما خطورة «الظهير البربري» الصادر في 16 ماي 1930؟',options:['فصل القبائل الأمازيغية عن القضاء الشرعي وإضعاف الوحدة الوطنية','منح المغرب الاستقلال الفوري','إلغاء نظام الحماية','تأسيس جيش وطني مغربي'],correct:0,why:'أراد تقسيم المغاربة قضائيا على أساس عرقي، فكان شرارة احتجاج وطني واسع وتوحيد للحركة الوطنية.'},
+  {id:'p6',q:'أي ثروة استغلتها فرنسا بكثافة في خريبكة؟',options:['الفوسفاط','النفط','القطن','الذهب'],correct:0,why:'بدأ استغلال فوسفاط خريبكة سنة 1921، وتأسس المكتب الشريف للفوسفاط سنة 1920 ليحتكر هذا المورد الاستراتيجي.'}
+ ]
+},
+{
+ id:'war', no:'2', short:'الحرب العالمية الثانية', period:'1939 – 1945',
+ title:'مساهمة المغرب في الحرب العالمية الثانية',
+ color:'#a9682c', soft:'#f6e4c4', icon:ICONS.war,
+ focus:'الكوم والتابور، مونتي كاسينو، عملية تورش، مؤتمر أنفا، وثيقة 11 يناير 1944.',
+ objectives:['رصد أشكال المساهمة البشرية والاقتصادية والسياسية','ترتيب الأحداث من 1939 إلى 1945','تفسير أثر الحرب في تنامي المطالبة بالاستقلال'],
+ summary:[
+  'اندلعت الحرب في شتنبر 1939، وبعد هزيمة فرنسا في يونيو 1940 خضعت البلاد لحكومة فيشي المتعاونة مع ألمانيا.',
+  'في نونبر 1942 نزلت قوات أمريكية وبريطانية بالمغرب والجزائر في «عملية تورش»، فأصبح المغرب قاعدة استراتيجية للحلفاء.',
+  'شارك عشرات الآلاف من الجنود المغاربة ضمن وحدات «الكوم» و«التابور» في تونس وإيطاليا وفرنسا وألمانيا، وبرزوا في معركة مونتي كاسينو بإيطاليا سنة 1944.',
+  'اقتصاديا: موّن المغرب الحلفاء بالفوسفاط والمعادن والمواد الغذائية والمواشي والجلود، ووضع موانئه وسككه رهن العمليات العسكرية.',
+  'في يناير 1943 انعقد مؤتمر أنفا بالدار البيضاء بحضور تشيرشل وروزفلت وديغول وجيرو؛ والتقى السلطان محمد الخامس بالرئيس روزفلت الذي وعد بدعم استقلال المغرب.',
+  'رفض محمد الخامس تطبيق قوانين فيشي التمييزية ضد اليهود المغاربة، مؤكدا أنهم مغاربة لا فئة منفصلة.',
+  'أفضت هذه التحولات إلى تراجع هيبة فرنسا، وتوسع الحركة الوطنية، وتقديم وثيقة المطالبة بالاستقلال يوم 11 يناير 1944.'
+ ],
+ dates:[['شتنبر 1939','اندلاع الحرب'],['يونيو 1940','هزيمة فرنسا / فيشي'],['نونبر 1942','عملية تورش'],['يناير 1943','مؤتمر أنفا'],['1944','مونتي كاسينو'],['11 يناير 1944','وثيقة الاستقلال'],['ماي 1945','نهاية الحرب بأوروبا']],
+ pitfall:'المساهمة لم تكن عسكرية فقط: كانت بشرية واقتصادية وسياسية. ووثيقة 11 يناير 1944 مطالبة رسمية بالاستقلال وإنهاء الحماية، وليست إعلانا فعليا للاستقلال.',
+ miniTitle:'رتّب أحداث الحرب من الأقدم إلى الأحدث',
+ mini:{type:'timeline', max:120, events:[
+   'شتنبر 1939 · اندلاع الحرب العالمية الثانية',
+   'يونيو 1940 · هزيمة فرنسا وقيام حكومة فيشي',
+   'نونبر 1942 · الإنزال الأمريكي–البريطاني «عملية تورش»',
+   'يناير 1943 · مؤتمر أنفا بالدار البيضاء',
+   '11 يناير 1944 · وثيقة المطالبة بالاستقلال',
+   'ماي 1945 · نهاية الحرب في أوروبا'
+ ]},
+ quiz:[
+  {id:'w1',q:'ماذا كانت «عملية تورش» في نونبر 1942؟',options:['إنزال أمريكي–بريطاني بالمغرب والجزائر','غزو ألماني للمغرب','مؤتمر للصلح بالدار البيضاء','إعلان استقلال المغرب'],correct:0,why:'فتحت عملية تورش جبهة شمال أفريقيا، وجعلت المغرب قاعدة للحلفاء ومكانا لتقارب محمد الخامس مع الولايات المتحدة.'},
+  {id:'w2',q:'ما أهمية مؤتمر أنفا في يناير 1943 سياسيا؟',options:['لقاء محمد الخامس بروزفلت ووعد أمريكي بدعم استقلال المغرب','توقيع معاهدة فاس','تقسيم المغرب بين فرنسا وإسبانيا','تأسيس المكتب الشريف للفوسفاط'],correct:0,why:'جمع المؤتمر قادة الحلفاء، ومنح اللقاءُ بين السلطان وروزفلت الحركةَ الوطنية سندا دوليا مهما.'},
+  {id:'w3',q:'ماذا طالبت وثيقة 11 يناير 1944؟',options:['استقلال المغرب وإنهاء نظام الحماية','إصلاحات إدارية محدودة فقط','الانضمام إلى الحكومة الفرنسية','تقسيم المغرب إلى مناطق'],correct:0,why:'قدمتها الحركة الوطنية بموافقة السلطان، وطالبت صراحة بالاستقلال وإقامة نظام دستوري ملكي.'},
+  {id:'w4',q:'أي عبارة تلخص مساهمة المغرب العسكرية؟',options:['جنود «الكوم» و«التابور» في تونس وإيطاليا وفرنسا وألمانيا','أسطول بحري مغربي مستقل','قوات جوية مغربية وطنية','مشاركة دبلوماسية دون جنود'],correct:0,why:'حارب عشرات الآلاف من المغاربة ضمن الجيش الفرنسي في جبهات متعددة، وسقط منهم آلاف بين قتيل وجريح ومفقود.'},
+  {id:'w5',q:'في أي معركة إيطالية اشتهرت الوحدات المغربية سنة 1944؟',options:['مونتي كاسينو','ستالينغراد','النورماندي','العلمين'],correct:0,why:'عرفت معركة مونتي كاسينو بشراسة القتال، وشاركت فيها وحدات مغربية ضمن قوات الحلفاء لاقتحام خط الدفاع الألماني.'},
+  {id:'w6',q:'ما أبرز أثر سياسي للمشاركة المغربية في الحرب؟',options:['تراجع هيبة فرنسا وتقوية المطالبة بالاستقلال','ترسيخ نظام الحماية نهائيا','إلغاء الملكية المغربية','عزل المغرب عن العالم'],correct:0,why:'كشفت الحرب ضعف القوة الاستعمارية، ورفعت سقف المطالب من الإصلاحات إلى الاستقلال التام سنة 1944.'}
+ ]
+},
+{
+ id:'ottoman', no:'3', short:'سقوط العثمانيين', period:'1914 – 1924',
+ title:'سقوط الإمبراطورية العثمانية وتوغل الاستعمار بالمشرق العربي',
+ color:'#793f4b', soft:'#f0dde1', icon:ICONS.ottoman,
+ focus:'سايكس–بيكو، سان ريمو، الانتدابان الفرنسي والبريطاني، سيفر ولوزان، إلغاء الخلافة.',
+ objectives:['تفسير أسباب انهيار الدولة العثمانية','التمييز بين مناطق النفوذ الفرنسية والبريطانية','ربط الانتداب بردود الفعل الوطنية بالمشرق'],
+ summary:[
+  'دخلت الدولة العثمانية الحرب العالمية الأولى في نونبر 1914 إلى جانب ألمانيا والنمسا–المجر، فهزمت سنة 1918 ووقعت هدنة مودروس يوم 30 أكتوبر 1918.',
+  'قاد الشريف حسين بن علي الثورة العربية سنة 1916 بدعم بريطاني، مقابل وعود مراسلات الحسين–مكماهون (1915–1916) باستقلال العرب، لكن بريطانيا تنصلت منها.',
+  'اتفاقية سايكس–بيكو السرية في ماي 1916 قسّمت المشرق بين فرنسا وبريطانيا بموافقة روسيا.',
+  'مؤتمر سان ريمو في أبريل 1920 وزع الانتدابات، وأقرتها عصبة الأمم سنة 1922: فرنسا على سوريا ولبنان، وبريطانيا على العراق وفلسطين وشرق الأردن.',
+  'مصر كانت تحت الاحتلال البريطاني منذ 1882، ثم حماية 1914، واندلعت بها ثورة 1919 بقيادة سعد زغلول والوفد.',
+  'معاهدة سيفر 1920 فككت الممتلكات العثمانية، لكن حرب الاستقلال التركية بقيادة مصطفى كمال أفضت إلى معاهدة لوزان يوم 24 يوليوز 1923 والاعتراف بجمهورية تركيا.',
+  'أُلغيت السلطنة في نونبر 1922، والخلافة العثمانية يوم 3 مارس 1924، فانتهى الإطار السياسي–الديني الجامع للمشرق.',
+  'رد العرب بثورات: العراق 1920، سوريا الكبرى 1925–1927، وثورة 1919 بمصر، إضافة إلى الانتفاضات الفلسطينية المتكررة.'
+ ],
+ dates:[['نونبر 1914','دخول العثمانيين الحرب'],['ماي 1916','سايكس–بيكو'],['يونيو 1916','الثورة العربية'],['30 أكتوبر 1918','هدنة مودروس'],['أبريل 1920','سان ريمو'],['10 غشت 1920','سيفر'],['24 يوليوز 1923','لوزان'],['3 مارس 1924','إلغاء الخلافة']],
+ pitfall:'الانتداب ليس استقلالا ولا حماية لدولة قائمة؛ هو وصاية استعمارية مقنعة بقرار من عصبة الأمم على أراضٍ كانت عثمانية.',
+ miniTitle:'طابق الوثيقة أو الحدث بدلالته',
+ mini:{type:'match', max:160, pairs:[
+   {id:'m1',left:'اتفاقية سايكس–بيكو · 1916',right:'تقسيم سري فرنسي–بريطاني للمشرق'},
+   {id:'m2',left:'مؤتمر سان ريمو · 1920',right:'توزيع الانتدابات على فرنسا وبريطانيا'},
+   {id:'m3',left:'معاهدة سيفر · 1920',right:'تفكيك ممتلكات الدولة العثمانية'},
+   {id:'m4',left:'معاهدة لوزان · 1923',right:'الاعتراف بجمهورية تركيا الحديثة'},
+   {id:'m5',left:'إلغاء الخلافة · 3 مارس 1924',right:'نهاية الخلافة العثمانية رسميا'},
+   {id:'m6',left:'ثورة العراق · 1920',right:'مقاومة الانتداب البريطاني'},
+   {id:'m7',left:'الثورة السورية الكبرى · 1925–1927',right:'مقاومة الانتداب الفرنسي'},
+   {id:'m8',left:'مصر · 1882 وثورة 1919',right:'احتلال بريطاني مباشر وثورة وطنية'}
+ ]},
+ quiz:[
+  {id:'o1',q:'إلى جانب أي طرف دخلت الدولة العثمانية الحرب العالمية الأولى؟',options:['ألمانيا والنمسا–المجر','بريطانيا وفرنسا','الولايات المتحدة','روسيا وحدها'],correct:0,why:'تحالفت مع ألمانيا في نونبر 1914، فكانت هزيمتها سنة 1918 مدخلا لتقسيم ممتلكاتها العربية.'},
+  {id:'o2',q:'ما مضمون اتفاقية سايكس–بيكو سنة 1916؟',options:['تقسيم سري للمشرق بين فرنسا وبريطانيا','منح العرب الاستقلال التام','تأسيس عصبة الأمم','توحيد سوريا والعراق'],correct:0,why:'كانت اتفاقية سرية متناقضة مع وعود بريطانيا للشريف حسين، ورسمت مناطق نفوذ وإدارة مباشرة.'},
+  {id:'o3',q:'ماذا قرر مؤتمر سان ريمو في أبريل 1920؟',options:['فرنسا: سوريا ولبنان · بريطانيا: العراق وفلسطين وشرق الأردن','استقلال كل الدول العربية','ضم المشرق إلى تركيا','تقسيم المغرب بين فرنسا وإسبانيا'],correct:0,why:'حوّل سان ريمو التقسيم السري إلى انتدابات أقرتها عصبة الأمم سنة 1922.'},
+  {id:'o4',q:'ما الفرق بين معاهدتي سيفر 1920 ولوزان 1923؟',options:['سيفر فككت الدولة العثمانية، ولوزان اعترفت بتركيا الحديثة','سيفر منحت الاستقلال للعرب، ولوزان أعادته للعثمانيين','كلتاهما تعلقان بالمغرب','لوزان سبقت سيفر زمنيا'],correct:0,why:'رفضت الحركة الكمالية سيفر، وفرضت لوزان بعد حرب الاستقلال، فاعترفت بحدود تركيا وسيادتها.'},
+  {id:'o5',q:'متى أُلغيت الخلافة العثمانية رسميا؟',options:['3 مارس 1924','30 أكتوبر 1918','16 ماي 1930','29 نونبر 1947'],correct:0,why:'ألغاها مصطفى كمال أتاتورك بعد إلغاء السلطنة في نونبر 1922، فانتهى الرمز السياسي–الديني الجامع.'},
+  {id:'o6',q:'ماذا شهدت مصر سنة 1919؟',options:['ثورة وطنية ضد الاحتلال البريطاني بقيادة الوفد وسعد زغلول','خضوعها للانتداب الفرنسي','توحيدها مع سوريا','إلغاء الملكية'],correct:0,why:'كانت مصر محتلة بريطانيا منذ 1882 ثم حماية منذ 1914، فجاءت ثورة 1919 مطالبة بالاستقلال.'}
+ ]
+},
+{
+ id:'palestine', no:'4', short:'القضية الفلسطينية', period:'1897 – 1973',
+ title:'القضية الفلسطينية: الجذور والانتداب والنكبة',
+ color:'#4e5b2c', soft:'#e3e7cf', icon:ICONS.palestine,
+ focus:'بازل 1897، بلفور 1917، الانتداب 1922، قرار 181، النكبة 1948، 1964 و1967.',
+ objectives:['تتبع الجذور الفكرية والسياسية للقضية','تحليل قرار التقسيم 181 ونتائج حرب 1948','تحديد محطات 1964 و1967 و1973 والقرارات الأممية'],
+ summary:[
+  'ظهرت الحركة الصهيونية في أواخر القرن التاسع عشر بهدف إقامة وطن قومي لليهود بفلسطين، وعقدت مؤتمرها الأول ببازل بسويسرا سنة 1897 بزعامة ثيودور هرتزل.',
+  'تكثفت الهجرة اليهودية وشراء الأراضي عبر الصندوق القومي اليهودي، وقامت مستوطنات (كيبوتسات) بدعم خارجي.',
+  'في 2 نونبر 1917 أصدر وزير خارجية بريطانيا آرثر بلفور تصريحا يؤيد «وطنا قوميا للشعب اليهودي» بفلسطين، مع عبارة عن عدم الإضرار بالحقوق المدنية والدينية للطوائف غير اليهودية.',
+  'أقرت عصبة الأمم الانتداب البريطاني على فلسطين سنة 1922 وضمّنته وعد بلفور، فتسهلت الهجرة والاستيطان.',
+  'قاوم الفلسطينيون بثورات 1920 و1929 وثورتهم الكبرى 1936–1939؛ واقترحت لجنة بيل التقسيم سنة 1937، ثم قيّد الكتاب الأبيض 1939 الهجرة وبيع الأراضي.',
+  'يوم 29 نونبر 1947 أصدرت الجمعية العامة للأمم المتحدة القرار 181 (II) بتقسيم فلسطين إلى دولتين عربية (نحو 43%) ويهودية (نحو 56%) وتدويل القدس.',
+  'في 14 ماي 1948 أُعلن قيام إسرائيل، وانتهى الانتداب يوم 15 ماي، فاندلعت الحرب العربية–الإسرائيلية ووقعت النكبة: تهجير نحو 750 ألف فلسطيني وتدمير مئات القرى.',
+  'أقر القرار 194 في دجنبر 1948 حق العودة والتعويض للاجئين. وتأسست منظمة التحرير الفلسطينية سنة 1964.',
+  'في يونيو 1967 احتلت إسرائيل الضفة الغربية بما فيها القدس الشرقية، وقطاع غزة، وسيناء، والجولان؛ وأصدر مجلس الأمن القرار 242. وفي أكتوبر 1973 اندلعت حرب أكتوبر.'
+ ],
+ dates:[['1897','مؤتمر بازل'],['2 نونبر 1917','وعد بلفور'],['1922','الانتداب البريطاني'],['1936–1939','الثورة الكبرى'],['29 نونبر 1947','القرار 181'],['1948','النكبة'],['1964','منظمة التحرير'],['1967','حرب يونيو'],['1973','حرب أكتوبر']],
+ pitfall:'قرار 181 قرارُ توصية من الجمعية العامة بتقسيم الأرض، وليس استفتاءً لسكان فلسطين. والنكبة ليست مجرد هزيمة عسكرية، بل تهجير واسع وتدمير لقرى ومجتمع.',
+ miniTitle:'رتّب محطات القضية الفلسطينية',
+ mini:{type:'timeline', max:140, events:[
+   '1897 · المؤتمر الصهيوني الأول ببازل',
+   '2 نونبر 1917 · وعد بلفور',
+   '1922 · إقرار الانتداب البريطاني على فلسطين',
+   '1936–1939 · الثورة الفلسطينية الكبرى',
+   '29 نونبر 1947 · قرار التقسيم 181',
+   '1948 · النكبة وإعلان قيام إسرائيل',
+   '1967 · حرب يونيو واحتلال الضفة وغزة والقدس الشرقية'
+ ]},
+ quiz:[
+  {id:'f1',q:'ماذا نصّ وعد بلفور الصادر يوم 2 نونبر 1917؟',options:['تأييد بريطاني لإقامة وطن قومي لليهود في فلسطين','منح فلسطين الاستقلال الفوري','تقسيم المغرب','إلغاء الانتداب'],correct:0,why:'كان تصريحا سياسيا بريطانيا، وضُمّن لاحقا في صك الانتداب سنة 1922، فأعطى المشروع الصهيوني غطاء دوليا.'},
+  {id:'f2',q:'متى أقرت عصبة الأمم الانتداب البريطاني على فلسطين؟',options:['1922','1912','1930','1956'],correct:0,why:'دخل صك الانتداب حيز التنفيذ سنة 1923، وتضمن وعد بلفور وتسهيل الهجرة والاستيطان اليهوديين.'},
+  {id:'f3',q:'ما مضمون قرار الجمعية العامة 181 الصادر في 29 نونبر 1947؟',options:['تقسيم فلسطين إلى دولتين عربية ويهودية وتدويل القدس','عودة كل اللاجئين فورا','توحيد فلسطين مع سوريا','إنهاء الوجود البريطاني دون تقسيم'],correct:0,why:'خصص نحو 56% للدولة اليهودية و43% للعربية رغم أن اليهود كانوا أقلية سكانية ويملكون جزءا صغيرا من الأرض.'},
+  {id:'f4',q:'ما المقصود بالنكبة سنة 1948؟',options:['تهجير نحو 750 ألف فلسطيني وتدمير مئات القرى وقيام إسرائيل','توقيع معاهدة فاس','انسحاب بريطانيا من مصر','تأسيس جامعة الدول العربية'],correct:0,why:'رافقت حرب 1948 عملية تهجير واسعة، ووسعت إسرائيل سيطرتها إلى نحو 78% من أرض فلسطين الانتدابية.'},
+  {id:'f5',q:'ماذا احتلت إسرائيل في حرب يونيو 1967؟',options:['الضفة الغربية والقدس الشرقية وغزة وسيناء والجولان','جنوب لبنان فقط','المغرب العربي','شبه الجزيرة العربية'],correct:0,why:'غيرت حرب 1967 الخريطة جذريا، وأصدر مجلس الأمن بعدها القرار 242 الداعي إلى انسحاب مقابل السلام.'},
+  {id:'f6',q:'متى تأسست منظمة التحرير الفلسطينية؟',options:['1964','1947','1973','1922'],correct:0,why:'تأسست سنة 1964 لتكون الإطار السياسي الممثل للشعب الفلسطيني، ثم اعترفت بها الأمم المتحدة ممثلا شرعيا سنة 1974.'}
+ ]
+}
+];
+
+/* ─────────── الامتحان النهائي: 12 سؤالا ─────────── */
+const FINAL_QUESTIONS = [
+ {id:'x1',q:'أي عبارة تصف نظام الحماية بالمغرب بدقة؟',options:['سيادة شكلية للسلطان وسلطة فعلية للمقيم العام','استعمار استيطاني مباشر يلغي الملكية','انتداب من عصبة الأمم على دولة قائمة','حكم ذاتي كامل للمغاربة'],correct:0,why:'الحماية نظام ثنائي بمعاهدة: تبقى المؤسسات المغربية شكلا، بينما تحتكر فرنسا القرار الفعلي.'},
+ {id:'x2',q:'أي حدث أسس الحماية الفرنسية، ومن كان أول مقيم عام؟',options:['معاهدة فاس 1912 · هوبير ليوطي','مؤتمر أنفا 1943 · تشرشل','ظهير 1930 · محمد الخامس','سان ريمو 1920 · غورو'],correct:0,why:'وقعت معاهدة فاس يوم 30 مارس 1912، وعُين ليوطي أول مقيم عام فرنسي بالمغرب.'},
+ {id:'x3',q:'ما القاسم المشترك بين ظهير التحفيظ 1913 ومد السكك والموانئ؟',options:['خدمة الاستيطان واستغلال الأرض ونقل المواد الأولية','تحقيق تنمية متوازنة للفلاح المغربي','تعريب الإدارة والتعليم','استقلال القضاء'],correct:0,why:'صُممت البنية العقارية والنقلية لتخدم المعمرين وتصدير الفوسفاط والمنتوجات نحو فرنسا.'},
+ {id:'x4',q:'لماذا عُدّ الظهير البربري 16 ماي 1930 منعطفا وطنيا؟',options:['لأنه استهدف الوحدة الدينية والقضائية وأثار احتجاجا موحدا','لأنه منح الاستقلال','لأنه ألغى الضرائب','لأنه أسس المكتب الشريف للفوسفاط'],correct:0,why:'وحّد رفضُه بين النخبة والعلماء والجماهير، ومهد لبروز كتلة العمل الوطني والحركة الوطنية المنظمة.'},
+ {id:'x5',q:'أي حدث عسكري جعل المغرب قاعدة للحلفاء ومهد لمؤتمر أنفا؟',options:['الإنزال الأمريكي–البريطاني في نونبر 1942 «تورش»','معركة مونتي كاسينو','معاهدة لوزان','ثورة 1919 بمصر'],correct:0,why:'بعد تورش أصبح المغرب مركزا استراتيجيا، فانعقد أنفا في يناير 1943 على أرضه.'},
+ {id:'x6',q:'كيف مهدت الحرب العالمية الثانية لوثيقة 11 يناير 1944؟',options:['أضعفت هيبة فرنسا، وقوّت وعي المغاربة ومطالبهم بالاستقلال','رسخت الحماية قانونيا','أنهت الملكية','منعت أي اتصال بالحلفاء'],correct:0,why:'المشاركة العسكرية والاقتصادية، ولقاء أنفا، وتراجع فرنسا، كلها رفعت سقف الحركة الوطنية إلى المطالبة بالاستقلال.'},
+ {id:'x7',q:'ما الفرق الجوهري بين الحماية والانتداب؟',options:['الحماية معاهدة مع دولة قائمة (المغرب)، والانتداب وصاية على أراضٍ عثمانية سابقة بقرار عصبة الأمم','لا فرق بينهما','الانتداب خاص بالمغرب فقط','الحماية ألغت السلطان نهائيا'],correct:0,why:'المغرب ظل دولة ذات معاهدة حماية، أما سوريا ولبنان والعراق وفلسطين وشرق الأردن فخضعت لانتدابات دولية.'},
+ {id:'x8',q:'أي دولتين وضعهما سان ريمو 1920 تحت الانتداب الفرنسي؟',options:['سوريا ولبنان','العراق وفلسطين','مصر والسودان','المغرب وتونس'],correct:0,why:'أما العراق وفلسطين وشرق الأردن فكانت تحت الانتداب البريطاني.'},
+ {id:'x9',q:'ما نتيجة معاهدة لوزان 1923 وما تبعها سنة 1924؟',options:['الاعتراف بجمهورية تركيا، ثم إلغاء الخلافة العثمانية','تقسيم المشرق نهائيا','عودة السلطان العثماني للمشرق','استقلال فلسطين'],correct:0,why:'رسخت لوزان انتصار الحركة الكمالية، وألغى مصطفى كمال الخلافة يوم 3 مارس 1924.'},
+ {id:'x10',source:'«تنظر حكومة صاحب الجلالة بعين العطف إلى إقامة وطن قومي للشعب اليهودي في فلسطين…»',q:'إلى أي وثيقة يعود هذا المقتطف؟',options:['وعد بلفور · 2 نونبر 1917','معاهدة فاس · 1912','القرار 242 · 1967','وثيقة الاستقلال · 1944'],correct:0,why:'تصريح بلفور البريطاني، وضُمّن لاحقا في صك الانتداب على فلسطين سنة 1922.'},
+ {id:'x11',q:'ما طبيعة قرار الجمعية العامة 181 الصادر في 29 نونبر 1947؟',options:['توصية بتقسيم فلسطين إلى دولتين عربية ويهودية وتدويل القدس','قرار ملزم بعودة اللاجئين','إنهاء فوري للانتداب دون تقسيم','توحيد فلسطين والأردن'],correct:0,why:'رفضه العرب والفلسطينيون لأنه منح الأقلية اليهودية المساحة الأكبر، وقبله قادة الحركة الصهيونية أساسا لإعلان إسرائيل.'},
+ {id:'x12',q:'ما أبرز نتيجة لحرب يونيو 1967؟',options:['احتلال الضفة الغربية والقدس الشرقية وغزة وسيناء والجولان','انسحاب إسرائيل من كل الأراضي','توقيع معاهدة فاس','إلغاء منظمة التحرير'],correct:0,why:'أدت إلى القرار 242 «الأرض مقابل السلام»، وعمقت قضية اللاجئين والاحتلال والاستيطان.'}
+];
+
+/* ─────────── بنك الأسئلة الكامل ─────────── */
+const ALL_QUESTIONS = [];
+CHAPTERS.forEach(ch => ch.quiz.forEach(q => ALL_QUESTIONS.push({...q, chapter:ch.short, chapterId:ch.id})));
+FINAL_QUESTIONS.forEach(q => ALL_QUESTIONS.push({...q, chapter:'الامتحان النهائي', chapterId:'final'}));
+const QUESTION_BY_ID = Object.fromEntries(ALL_QUESTIONS.map(q => [q.id, q]));
+
+/* ═══════════ الحالة والحفظ ═══════════ */
+const SAVE_KEY = 'qafilat-al-dhakira-v1';
+const SOUND_KEY = 'qafilat-sound-v1';
+const defaultState = () => ({ name:'', best:{}, finalBest:0, finalPassed:false, speedBest:0, mistakes:[], gamesPlayed:0 });
+let state = defaultState();
+try {
+  const raw = localStorage.getItem(SAVE_KEY);
+  if (raw) {
+    const parsed = JSON.parse(raw);
+    state = {...defaultState(), ...parsed, best:(parsed && parsed.best) ? parsed.best : {}};
+    if (!Array.isArray(state.mistakes)) state.mistakes = [];
+  }
+} catch (err) { /* الخصوصية أو المتصفح يمنع التخزين: تستمر اللعبة دون حفظ */ }
+
+let soundOn = true;
+try { soundOn = localStorage.getItem(SOUND_KEY) !== 'off'; } catch (err) {}
+
+function saveState(){
+  try { localStorage.setItem(SAVE_KEY, JSON.stringify(state)); } catch (err) {}
+}
+function escapeHTML(value){
+  return String(value ?? '').replace(/[&<>"']/g, ch => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]));
+}
+function shuffle(array){
+  const a = array.slice();
+  for (let i=a.length-1; i>0; i--){ const j=Math.floor(Math.random()*(i+1)); [a[i],a[j]]=[a[j],a[i]]; }
+  return a;
+}
+function completedCount(){ return CHAPTERS.filter(c => state.best[c.id] && state.best[c.id].completed).length; }
+function allComplete(){ return completedCount() === CHAPTERS.length; }
+function totalStars(){ return CHAPTERS.reduce((s,c) => s + ((state.best[c.id] && state.best[c.id].stars) || 0), 0); }
+function totalPoints(){
+  const stations = CHAPTERS.reduce((s,c) => s + ((state.best[c.id] && state.best[c.id].score) || 0), 0);
+  return stations + (state.finalBest || 0);
+}
+function rankInfo(){
+  const s = totalStars();
+  if (state.finalPassed && s >= 9) return {name:'أستاذ البكالوريا', next:'أتممت المحطات والامتحان بنجاح — جاهز للمراجعة الوطنية.'};
+  if (s >= 9) return {name:'مؤرخ متميز', next:'انجح في الامتحان النهائي (9/12) لتنال لقب أستاذ البكالوريا.'};
+  if (s >= 5) return {name:'مُحلِّل الوثائق', next:'اجمع 9 نجوم لترتقي إلى رتبة مؤرخ متميز.'};
+  if (s >= 1) return {name:'حافظ التواريخ', next:'اجمع 5 نجوم لتصبح محلل وثائق.'};
+  return {name:'رحّالة مبتدئ', next:'أنجز أول محطة لتنال وسامك الأول.'};
+}
+function recordMistake(qid, correct){
+  const has = state.mistakes.includes(qid);
+  if (correct && has) state.mistakes = state.mistakes.filter(id => id !== qid);
+  if (!correct && !has) state.mistakes.push(qid);
+}
+function starSVG(filled, size=18){
+  return `<svg width="${size}" height="${size}" viewBox="0 0 24 24" fill="currentColor" class="${filled?'text-amber-400 drop-shadow-sm':'text-stone-300'}" aria-hidden="true"><path d="m12 2 2.92 6.63 7.18.62-5.47 4.73 1.83 7.02L12 17.27l-6.46 3.73 1.83-7.02-5.47-4.73 7.18-.62Z"/></svg>`;
+}
+function starsHTML(n, size=18){
+  let h = '<span class="flex items-center gap-0.5" aria-label="'+n+' من 3 نجوم">';
+  for (let i=1;i<=3;i++) h += starSVG(i<=n,size);
+  return h + '</span>';
+}
+function checkIcon(){ return '<svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.6 4.7L19 6.8"/></svg>'; }
+function crossIcon(){ return '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg>'; }
+function arrowLeft(){ return '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5"/><path d="m12 19-7-7 7-7"/></svg>'; }
+function arrowRight(){ return '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>'; }
+
+/* ═══════════ الصوت ═══════════ */
+let audioCtx = null;
+function ensureAudio(){
+  if (!soundOn) return null;
+  try {
+    if (!audioCtx) audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+    if (audioCtx.state === 'suspended') audioCtx.resume();
+    return audioCtx;
+  } catch (err) { return null; }
+}
+function tone(freq, duration, type='sine', delay=0, peak=.075){
+  const ctx = ensureAudio(); if (!ctx) return;
+  const t0 = ctx.currentTime + delay;
+  const osc = ctx.createOscillator();
+  const gain = ctx.createGain();
+  osc.type = type; osc.frequency.setValueAtTime(freq, t0);
+  gain.gain.setValueAtTime(.0001, t0);
+  gain.gain.exponentialRampToValueAtTime(peak, t0 + .016);
+  gain.gain.exponentialRampToValueAtTime(.0001, t0 + duration);
+  osc.connect(gain); gain.connect(ctx.destination);
+  osc.start(t0); osc.stop(t0 + duration + .04);
+}
+function playSound(kind){
+  if (!soundOn) return;
+  if (kind === 'click') tone(430,.055,'triangle',0,.035);
+  else if (kind === 'correct'){ tone(620,.12,'sine',0,.085); tone(930,.17,'sine',.085,.072); }
+  else if (kind === 'wrong'){ tone(205,.2,'sawtooth',0,.062); tone(135,.25,'sawtooth',.07,.05); }
+  else if (kind === 'flip') tone(520,.075,'square',0,.035);
+  else if (kind === 'hint'){ tone(760,.1,'sine',0,.05); tone(510,.12,'sine',.08,.04); }
+  else if (kind === 'win'){ [392,523.25,659.25,783.99].forEach((f,i)=>tone(f,.34,'triangle',i*.075,.068)); }
+  else if (kind === 'lose'){ tone(240,.24,'sawtooth',0,.07); tone(150,.42,'sawtooth',.2,.058); }
+  else if (kind === 'tick') tone(990,.045,'square',0,.027);
+}
+function renderSoundButton(){
+  const btn = $('sound-toggle');
+  btn.setAttribute('aria-pressed', String(soundOn));
+  btn.setAttribute('aria-label', soundOn ? 'اكتم المؤثرات الصوتية' : 'فعّل المؤثرات الصوتية');
+  btn.title = soundOn ? 'الصوت يعمل' : 'الصوت مكتوم';
+  btn.innerHTML = soundOn
+   ? '<svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6.4 9H3v6h3.4l4.6 4Z"/><path d="M15.5 8.8a4.6 4.6 0 0 1 0 6.4"/><path d="M18.2 6.1a8.1 8.1 0 0 1 0 11.8"/></svg>'
+   : '<svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6.4 9H3v6h3.4l4.6 4Z"/><path d="m16.5 9.2 5 5.6M21.5 9.2l-5 5.6"/></svg>';
+}
+
+/* ═══════════ تنبيهات واحتفال ═══════════ */
+let toastTimer = null;
+function toast(message){
+  const el = $('toast');
+  el.textContent = message;
+  el.classList.remove('hidden');
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(() => el.classList.add('hidden'), 3400);
+}
+function confetti(){
+  const box = $('confetti'); box.innerHTML = '';
+  const colors = ['#e0b84a','#bd6338','#0f5e57','#f6ecd8','#a9443e','#7d9a52'];
+  const count = window.innerWidth < 640 ? 34 : 62;
+  for (let i=0;i<count;i++){
+    const s = document.createElement('span');
+    s.className = 'confetti-piece';
+    const size = 6 + Math.random()*7.5;
+    s.style.cssText = `left:${Math.random()*100}%;width:${size}px;height:${size*1.32}px;background:${colors[i%colors.length]};--dx:${(Math.random()*2-1)*24}vw;--dur:${1.75+Math.random()*1.25}s;animation-delay:${Math.random()*.42}s;opacity:.95`;
+    box.appendChild(s);
+  }
+  setTimeout(() => { box.innerHTML=''; }, 3300);
+}
+
+/* ═══════════ إدارة الشاشات ═══════════ */
+let activeScreen = 'home';
+let currentChapterId = 'protect';
+let run = null;        // جلسة محطة
+let finalRun = null;   // جلسة امتحان
+let speedRun = null;   // جلسة سرعة
+
+function stopSpeed(){
+  if (!speedRun) return;
+  if (speedRun.timer){ clearInterval(speedRun.timer); speedRun.timer = null; }
+  if (speedRun.advanceTimer){ clearTimeout(speedRun.advanceTimer); speedRun.advanceTimer = null; }
+}
+function clearMiniTimer(){
+  if (run && run.mini && run.mini.advanceTimer){ clearTimeout(run.mini.advanceTimer); run.mini.advanceTimer = null; }
+}
+function cancelSpeech(){
+  try { if (window.speechSynthesis) window.speechSynthesis.cancel(); } catch (err) {}
+}
+function showScreen(id){
+  stopSpeed(); clearMiniTimer(); cancelSpeech();
+  $$('.screen').forEach(s => { s.hidden = true; });
+  const el = $('screen-' + id);
+  if (!el) return;
+  el.hidden = false;
+  el.classList.remove('screen'); void el.offsetWidth; el.classList.add('screen');
+  activeScreen = id;
+  if (id === 'map') renderMap();
+  if (id === 'home') renderHome();
+  updateHeader();
+  window.scrollTo({top:0, behavior: window.innerWidth < 700 ? 'auto' : 'smooth'});
+}
+function updateHeader(){
+  $('header-points').textContent = totalPoints().toLocaleString('ar-MA') + ' نقطة';
+}
+function vibrate(pattern){
+  try { if (navigator.vibrate) navigator.vibrate(pattern); } catch (err) {}
+}
+
+/* ═══════════ الشاشة الرئيسية ═══════════ */
+function renderHomeAxes(){
+  const box = $('home-axes');
+  box.innerHTML = CHAPTERS.map(ch => `
+   <div class="rounded-2xl border border-[#c9a968]/35 bg-[#fffbef]/80 p-2.5 shadow-sm sm:p-3.5">
+    <span class="font-kufi text-[.66rem] font-black sm:text-[.72rem]" style="color:${ch.color}">المحطة ${ch.no} · ${ch.period}</span>
+    <strong class="mt-1 block text-[.69rem] leading-5 text-forest-950 sm:text-[.79rem] sm:leading-6">${ch.short}</strong>
+   </div>`).join('');
+}
+function renderHome(){
+  renderHomeAxes();
+  const name = ($('player-name').value || state.name || '').trim();
+  const played = completedCount();
+  $('start-label').textContent = played > 0 ? 'واصل الرحلة' : 'ابدأ الرحلة';
+  $('home-save').textContent = played > 0 || state.finalPassed
+    ? `تقدمك المحفوظ: ${played}/4 محطات · ${totalStars()}/12 نجمة · الرتبة: ${rankInfo().name}${state.finalPassed ? ' · الامتحان: ناجح' : ''}`
+    : 'لا يحتاج التسجيل · تقدمك يُحفظ تلقائيا على هذا الجهاز';
+  if (state.name && !$('player-name').value) $('player-name').value = state.name;
+}
+
+/* ═══════════ الخريطة ═══════════ */
+function renderMap(){
+  const list = $('station-list');
+  list.innerHTML = CHAPTERS.map(ch => {
+    const b = state.best[ch.id];
+    const done = b && b.completed;
+    const stars = done ? (b.stars || 0) : 0;
+    return `
+    <article class="station-card relative overflow-hidden rounded-[1.55rem] border border-[#c9a968]/45 bg-[#fffdf6]/95 p-3.5 shadow-card sm:p-[1.05rem]" aria-label="المحطة ${ch.no}: ${ch.title}">
+     <span class="absolute inset-y-0 right-0 w-[.42rem]" style="background:${ch.color}" aria-hidden="true"></span>
+     <div class="flex items-start gap-3 pe-1.5 sm:gap-4">
+      <div class="grid h-14 w-14 flex-none place-items-center rounded-2xl border sm:h-[4.15rem] sm:w-[4.15rem]" style="background:${ch.soft};border-color:${ch.color}33;color:${ch.color}">${ch.icon}</div>
+      <div class="min-w-0 flex-1">
+       <div class="flex flex-wrap items-center justify-between gap-1.5">
+        <span class="text-[.62rem] font-extrabold sm:text-[.67rem]" style="color:${ch.color}">المحطة ${ch.no} · ${ch.period}</span>
+        ${done ? starsHTML(stars,17) : '<span class="rounded-full bg-stone-100 px-2 py-0.5 text-[.59rem] font-bold text-stone-500">جديدة</span>'}
+       </div>
+       <h3 class="mt-1.5 font-kufi text-[1.02rem] font-bold leading-7 text-forest-950 sm:text-[1.16rem] sm:leading-8">${ch.title}</h3>
+       <p class="mt-1 text-[.68rem] leading-5 text-stone-600 sm:text-[.74rem]">${ch.focus}</p>
+       <div class="mt-2.5 flex flex-wrap gap-1.5">
+        <span class="chip">مهمة تفاعلية</span><span class="chip">6 أسئلة مصححة</span>
+        ${done ? `<span class="chip !border-forest-800/20 !bg-[#e8f5ef] text-forest-900">أفضل رصيد ${b.score} نقطة</span>` : ''}
+       </div>
+      </div>
+     </div>
+     <div class="mt-3 flex items-center justify-between border-t border-dashed border-[#bda066]/40 pt-2.5 pe-1.5">
+      <span class="text-[.64rem] font-bold text-stone-500 sm:text-[.69rem]">${done ? 'أعدها لتحسّن النجوم والرصيد' : 'بطاقة درس ← مهمة ← اختبار'}</span>
+      <button data-open="${ch.id}" class="group flex h-10 flex-none items-center gap-2 rounded-full px-3.5 font-kufi text-[.7rem] font-bold text-white shadow-sm transition hover:brightness-110 active:scale-[.97] sm:text-[.75rem]" style="background:${ch.color}" aria-label="${done ? 'أعد المحطة' : 'ادخل المحطة'} ${ch.no}: ${ch.title}">
+       ${done ? 'إعادة' : 'ادخل'}${arrowLeft()}
+      </button>
+     </div>
+    </article>`;
+  }).join('');
+  $$('button[data-open]', list).forEach(btn => btn.addEventListener('click', () => { playSound('click'); openBrief(btn.getAttribute('data-open')); }));
+
+  /* لوحة الرتبة */
+  const rank = rankInfo();
+  $('rank-name').textContent = rank.name;
+  $('rank-next').textContent = rank.next;
+  $('rank-stars').textContent = totalStars() + ' / 12 نجمة';
+  $('side-points').textContent = totalPoints().toLocaleString('ar-MA');
+  $('side-done').textContent = completedCount() + '/4';
+  const progressUnits = completedCount() + (state.finalPassed ? 1 : 0);
+  const pct = Math.round(progressUnits / 5 * 100);
+  $('ring-label').textContent = pct + '%';
+  const ring = $('ring-progress');
+  ring.style.strokeDashoffset = String(314.159 * (1 - pct/100));
+
+  /* بطاقة الامتحان النهائي */
+  const unlocked = allComplete();
+  const finalCard = $('final-card');
+  if (unlocked){
+    finalCard.innerHTML = `
+     <div class="rounded-2xl border ${state.finalPassed ? 'border-emerald-800/25 bg-emerald-50' : 'border-gold/50 bg-[#fff7bd]'} p-3.5">
+      <div class="flex items-center justify-between gap-2">
+       <strong class="font-kufi text-[.78rem] text-forest-950 sm:text-[.83rem]">${state.finalPassed ? '✓ الامتحان النهائي: ناجح' : 'الامتحان النهائي مفتوح'}</strong>
+       <span class="rounded-full bg-white/80 px-2 py-1 text-[.61rem] font-black">${state.finalBest ? Math.round((state.finalBest-(state.finalPassed?150:0))/125) + '/12' : '12 سؤالا'}</span>
+      </div>
+      <p class="mt-1 text-[.65rem] font-semibold text-stone-600">شامل لكل المحاور · عتبة النجاح 9/12 · دون تصحيح فوري</p>
+      <button id="final-start-btn" class="mt-2.5 flex h-10 w-full items-center justify-center gap-2 rounded-xl bg-forest-950 font-kufi text-[.73rem] font-bold text-parchment-50 transition hover:bg-forest-700" aria-label="${state.finalPassed ? 'أعد الامتحان النهائي' : 'ابدأ الامتحان النهائي الشامل'}">${state.finalPassed ? 'إعادة الامتحان' : 'ابدأ الامتحان النهائي'}${arrowLeft()}</button>
+     </div>`;
+    $('final-start-btn').addEventListener('click', () => { playSound('click'); startFinal(); });
+  } else {
+    finalCard.innerHTML = `
+     <div class="rounded-2xl border border-stone-300/60 bg-stone-100/80 p-3.5" aria-label="الامتحان النهائي مغلق">
+      <div class="flex items-center gap-2.5">
+       <span class="grid h-10 w-10 flex-none place-items-center rounded-full bg-stone-200 text-stone-500"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="10.5" width="14" height="9.5" rx="2"/><path d="M8 10.5V7.8a4 4 0 0 1 8 0v2.7"/></svg></span>
+       <div><strong class="block text-[.75rem] text-stone-700">الامتحان النهائي مغلق</strong><small class="text-[.63rem] font-semibold text-stone-500">أكمل المحطات الأربع · ${completedCount()}/4 منجزة</small></div>
+      </div>
+     </div>`;
+  }
+  $('speed-best-map').textContent = state.speedBest ? `أفضل نتيجة: ${state.speedBest} نقطة · 12 سؤالا · 20 ثانية` : '12 سؤالا · 20 ثانية لكل سؤال · 3 محاولات';
+  $('mistake-count').textContent = state.mistakes.length;
+}
+
+/* ═══════════ بطاقة الدرس ═══════════ */
+function openBrief(id){
+  const ch = CHAPTERS.find(c => c.id === id); if (!ch) return;
+  currentChapterId = id; run = null;
+  renderBrief(ch);
+  showScreen('brief');
+}
+function renderBrief(ch){
+  const b = state.best[ch.id];
+  $('brief-content').innerHTML = `
+   <button id="brief-back" class="mb-3 flex h-10 items-center gap-1.5 rounded-full border border-[#b99a5d]/35 bg-white/70 px-3.5 text-[.69rem] font-extrabold text-forest-950 transition hover:bg-white" aria-label="عد إلى خريطة المحطات">${arrowRight()} خريطة المحطات</button>
+   <div class="grid overflow-hidden rounded-[1.8rem] border border-[#c9a968]/50 bg-[#fffdf6] shadow-card lg:grid-cols-12">
+    <div class="p-5 sm:p-7 lg:col-span-7">
+     <div class="flex flex-wrap items-center gap-2">
+      <span class="rounded-full px-3 py-1.5 font-kufi text-[.65rem] font-bold text-white sm:text-[.7rem]" style="background:${ch.color}">المحطة ${ch.no} · ${ch.period}</span>
+      ${b && b.completed ? `<span class="chip">أفضل رصيد ${b.score} · ${b.stars} نجوم</span>` : ''}
+     </div>
+     <h1 class="mt-4 font-kufi text-[1.62rem] font-bold leading-[1.55] text-forest-950 sm:text-[2.05rem] sm:leading-[1.45]">${ch.title}</h1>
+     <h2 class="mt-4 text-[.76rem] font-black text-terra-dark">أهداف التعلم · ماذا ستتقن؟</h2>
+     <ul class="mt-2 space-y-1.5">
+      ${ch.objectives.map(o => `<li class="flex items-start gap-2 text-[.78rem] font-semibold leading-6 text-ink sm:text-[.83rem]"><span class="mt-0.5 grid h-5 w-5 flex-none place-items-center rounded-full bg-emerald-100 text-emerald-800">${checkIcon()}</span>${o}</li>`).join('')}
+     </ul>
+     <h2 class="mt-4 text-[.76rem] font-black text-terra-dark">خلاصة الدرس المركّزة</h2>
+     <ul class="mt-2 space-y-2">
+      ${ch.summary.map(s => `<li class="relative border-r-[3px] border-gold/60 pe-3 text-[.76rem] leading-6 text-[#3e3427] sm:text-[.82rem] sm:leading-7">${s}</li>`).join('')}
+     </ul>
+     <div class="mt-4 flex flex-col gap-2 sm:flex-row">
+      <button id="brief-start" class="flex h-12 flex-1 items-center justify-center gap-2.5 rounded-xl font-kufi text-[.82rem] font-bold text-white shadow-pop transition hover:brightness-110 active:scale-[.99] sm:text-[.88rem]" style="background:${ch.color}" aria-label="ابدأ المهمة التفاعلية ثم الاختبار">ابدأ المهمة · ${ch.mini.max} نقطة ${arrowLeft()}</button>
+      <button id="speak-btn" class="flex h-12 items-center justify-center gap-2 rounded-xl border border-forest-900/20 bg-[#eef6f1] px-4 text-[.75rem] font-extrabold text-forest-950 transition hover:bg-[#dff0e8]" aria-label="استمع إلى خلاصة الدرس بصوت عربي" aria-pressed="false">
+       <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6.4 9H3v6h3.4l4.6 4Z"/><path d="M15.5 8.8a4.6 4.6 0 0 1 0 6.4"/></svg>
+       <span>استمع للخلاصة</span>
+      </button>
+     </div>
+    </div>
+    <aside class="border-t border-dashed border-[#bda066]/45 bg-[#f8eed8] p-5 sm:p-7 lg:col-span-5 lg:border-r lg:border-t-0" aria-label="الخط الزمني وتنبيه منهجي">
+     <h2 class="font-kufi text-base font-bold text-forest-950">الخط الزمني · احفظه</h2>
+     <ol class="mt-3 space-y-1.5">
+      ${ch.dates.map(([d,e]) => `<li class="flex items-center justify-between gap-2 rounded-xl border border-[#d2b979]/35 bg-[#fffaf0] px-3 py-2"><strong class="text-[.72rem] text-terra-dark sm:text-[.76rem]">${d}</strong><span class="text-left text-[.68rem] font-bold text-forest-950 sm:text-[.72rem]">${e}</span></li>`).join('')}
+     </ol>
+     <div class="mt-4 rounded-2xl border border-red-900/15 bg-red-50/85 p-3.5">
+      <strong class="text-[.72rem] text-red-950">⚠ خطأ شائع في الامتحان</strong>
+      <p class="mt-1.5 text-[.69rem] font-semibold leading-6 text-red-950/90">${ch.pitfall}</p>
+     </div>
+     <p class="mt-3 text-center text-[.66rem] font-bold text-stone-600">بعد المهمة: 6 أسئلة · تصحيح وشرح فوريان · مكافأة سلسلة حتى +60</p>
+    </aside>
+   </div>`;
+  $('brief-back').addEventListener('click', () => { playSound('click'); showScreen('map'); });
+  $('brief-start').addEventListener('click', () => { playSound('flip'); startMini(); });
+  $('speak-btn').addEventListener('click', toggleSpeech);
+}
+function toggleSpeech(){
+  const ch = CHAPTERS.find(c => c.id === currentChapterId);
+  const btn = $('speak-btn');
+  if (!window.speechSynthesis || typeof SpeechSynthesisUtterance === 'undefined'){ toast('القراءة الصوتية غير مدعومة في هذا المتصفح'); return; }
+  if (window.speechSynthesis.speaking){ window.speechSynthesis.cancel(); btn.setAttribute('aria-pressed','false'); btn.querySelector('span').textContent='استمع للخلاصة'; return; }
+  const utter = new SpeechSynthesisUtterance(ch.title + '. ' + ch.summary.join(' '));
+  utter.lang = 'ar-MA'; utter.rate = .94; utter.pitch = 1;
+  utter.onend = () => { btn.setAttribute('aria-pressed','false'); const sp=btn.querySelector('span'); if(sp) sp.textContent='استمع للخلاصة'; };
+  utter.onerror = utter.onend;
+  window.speechSynthesis.cancel();
+  window.speechSynthesis.speak(utter);
+  btn.setAttribute('aria-pressed','true'); btn.querySelector('span').textContent='أوقف القراءة';
+  toast('بدأت القراءة الصوتية للخلاصة');
+}
+
+/* ═══════════ المهمة التفاعلية ═══════════ */
+function getMiniMax(ch){ return ch.mini.max; }
+function startMini(){
+  const ch = CHAPTERS.find(c => c.id === currentChapterId);
+  clearMiniTimer();
+  const mini = {type:ch.mini.type, mistakes:0, hints:0, advanceTimer:null};
+  if (ch.mini.type === 'classify'){
+    mini.items = shuffle(ch.mini.items); mini.index = 0; mini.wrongCurrent = 0; mini.locked = false;
+  } else if (ch.mini.type === 'timeline'){
+    mini.shuffled = shuffle(ch.mini.events); mini.picked = []; mini.currentWrong = 0;
+  } else if (ch.mini.type === 'match'){
+    mini.leftOrder = shuffle(ch.mini.pairs.map(p => p.id));
+    mini.rightOrder = shuffle(ch.mini.pairs.map(p => p.id));
+    mini.matched = []; mini.selectedLeft = null; mini.pairWrong = {};
+  }
+  run = {
+    chapterId:ch.id, miniScore:0, miniMax:getMiniMax(ch), mini,
+    qIndex:0, prepared:{}, streak:0, bestStreak:0, correctCount:0, quizPoints:0,
+    answered:false, lifelineUsed:false, lifelineCurrent:false, currentOptions:[],
+    wrongQuestions:[], miniDone:false
+  };
+  $('mini-skip').classList.remove('hidden');
+  showScreen('mini');
+  renderMini();
+}
+function miniHeader(ch, progressPct, label){
+  $('mini-kicker').textContent = 'المهمة · المحطة ' + ch.no + ' · ' + ch.short;
+  $('mini-title').textContent = ch.miniTitle;
+  $('mini-score').textContent = run.miniScore;
+  $('mini-max-label').textContent = 'من ' + run.miniMax;
+  $('mini-progress-label').textContent = label;
+  $('mini-progress').style.width = Math.max(0, Math.min(100, progressPct)) + '%';
+}
+function renderMini(){
+  if (!run) return;
+  const ch = CHAPTERS.find(c => c.id === run.chapterId);
+  if (run.miniDone){ renderMiniComplete(); return; }
+  if (run.mini.type === 'classify') renderClassify(ch);
+  else if (run.mini.type === 'timeline') renderTimeline(ch);
+  else renderMatch(ch);
+}
+function renderClassify(ch){
+  const m = run.mini;
+  if (m.index >= m.items.length){ finishMini(); return; }
+  const item = m.items[m.index];
+  miniHeader(ch, (m.index / m.items.length) * 100, `البطاقة ${m.index+1} من ${m.items.length}`);
+  $('mini-body').innerHTML = `
+   <p class="mb-2.5 text-center text-[.73rem] font-bold text-stone-600 sm:text-[.78rem]">اقرأ الوثيقة ثم اختر الخانة الصحيحة · الخطأ لا ينهي المهمة لكنه يخفض مكافأة البطاقة</p>
+   <div id="classify-card" class="mx-auto max-w-2xl rounded-2xl border-2 border-dashed border-terra/50 bg-gradient-to-br from-[#fff8d8] to-[#f8e5ac] px-4 py-6 text-center shadow-inner sm:py-7" aria-label="الوثيقة رقم ${m.index+1}">
+    <span class="text-[.61rem] font-black uppercase tracking-[.18em] text-terra-dark">وثيقة · ${m.index+1}/${m.items.length}</span>
+    <strong class="mt-2.5 block font-kufi text-[1.02rem] leading-8 text-[#3c2b13] sm:text-[1.22rem] sm:leading-9">${item.text}</strong>
+   </div>
+   <div class="mx-auto mt-3.5 grid max-w-3xl gap-2 sm:grid-cols-3" role="group" aria-label="خانات التصنيف">
+    ${CLASSIFY_CATS.map(cat => `<button data-cat="${cat.id}" class="mini-choice rounded-2xl border-[1.5px] border-[#c9a968]/60 bg-white px-3 py-3 text-center shadow-sm" aria-label="صنّف في خانة ${cat.label}"><strong class="block text-[.72rem] text-forest-950 sm:text-[.76rem]">${cat.label}</strong><small class="mt-1 block text-[.6rem] font-semibold text-stone-500">${cat.hint}</small></button>`).join('')}
+   </div>
+   <p id="mini-feedback" class="mt-2.5 min-h-[1.4rem] text-center text-[.72rem] font-extrabold" aria-live="polite"></p>`;
+  $$('button[data-cat]', $('mini-body')).forEach(btn => btn.addEventListener('click', () => answerClassify(btn.getAttribute('data-cat'), btn)));
+}
+function answerClassify(cat, btn){
+  const ch = CHAPTERS.find(c => c.id === run.chapterId);
+  const m = run.mini;
+  if (m.locked) return;
+  const item = m.items[m.index];
+  const fb = $('mini-feedback');
+  if (cat === item.cat){
+    m.locked = true;
+    const gained = Math.max(6, 15 - 4*m.wrongCurrent);
+    run.miniScore += gained;
+    fb.textContent = `أحسنت · +${gained} نقطة`;
+    fb.className = 'mt-2.5 min-h-[1.4rem] text-center text-[.76rem] font-black text-emerald-700';
+    btn.classList.add('!border-emerald-700','!bg-emerald-100');
+    $$('button[data-cat]', $('mini-body')).forEach(b => { b.disabled = true; });
+    playSound('correct'); vibrate(28);
+    $('mini-score').textContent = run.miniScore;
+    $('mini-progress').style.width = (((m.index+1) / m.items.length) * 100) + '%';
+    m.advanceTimer = setTimeout(() => {
+      m.index++; m.wrongCurrent = 0; m.locked = false; m.advanceTimer = null;
+      if (m.index >= m.items.length) finishMini(); else renderMini();
+    }, 520);
+  } else {
+    m.wrongCurrent++; m.mistakes++;
+    btn.classList.add('shake','!border-red-700','!bg-red-50');
+    setTimeout(() => btn.classList.remove('shake','!border-red-700','!bg-red-50'), 480);
+    fb.textContent = 'ليست هذه الخانة · راجع: من يحكم؟ وما المورد؟ وما أثره على الإنسان؟';
+    fb.className = 'mt-2.5 min-h-[1.4rem] text-center text-[.72rem] font-extrabold text-red-800';
+    playSound('wrong'); vibrate([35,45,35]);
+  }
+}
+function renderTimeline(ch){
+  const m = run.mini;
+  if (m.picked.length >= ch.mini.events.length){ finishMini(); return; }
+  miniHeader(ch, (m.picked.length / ch.mini.events.length) * 100, `وضعت ${m.picked.length} من ${ch.mini.events.length} · الأقدم أولا`);
+  $('mini-body').innerHTML = `
+   <div class="mb-2.5 flex flex-wrap items-center justify-between gap-2">
+    <p class="text-[.73rem] font-bold text-stone-600 sm:text-[.78rem]">اضغط الأحداث بالترتيب الزمني من <strong>الأقدم</strong> إلى <strong>الأحدث</strong></p>
+    <button id="hint-btn" class="flex h-9 items-center gap-1.5 rounded-full border border-amber-800/25 bg-amber-50 px-3 text-[.66rem] font-extrabold text-amber-950 transition hover:bg-amber-100" aria-label="أبرز الحدث الموالي الصحيح مقابل خصم 12 نقطة في النهاية">💡 تلميح <span class="opacity-80">(-12)</span></button>
+   </div>
+   ${m.picked.length ? `<ol class="mb-3 space-y-1.5" aria-label="الأحداث التي رتبتها">${m.picked.map((e,i) => `<li class="flex items-center gap-2.5 rounded-xl border border-emerald-800/20 bg-emerald-50 px-2.5 py-2 text-[.7rem] font-bold text-emerald-950 sm:text-[.74rem]"><span class="grid h-7 w-7 flex-none place-items-center rounded-full bg-emerald-800 text-[.68rem] text-white">${i+1}</span>${e}</li>`).join('')}</ol>` : '<p class="mb-2.5 rounded-xl border border-dashed border-stone-300 bg-white/70 px-3 py-2.5 text-center text-[.68rem] font-semibold text-stone-500">لم تضع أي حدث بعد · ابدأ بأقدم تاريخ</p>'}
+   <div class="grid gap-2 sm:grid-cols-2" role="group" aria-label="الأحداث المتبقية">
+    ${m.shuffled.map((e,i) => `<button data-pos="${i}" class="timeline-btn rounded-2xl border-[1.5px] border-[#c9a968]/65 bg-white px-3.5 py-3 text-right text-[.73rem] font-extrabold text-forest-950 shadow-sm sm:text-[.78rem]" aria-label="اختر الحدث: ${e}">${e}</button>`).join('')}
+   </div>
+   <p id="mini-feedback" class="mt-2.5 min-h-[1.4rem] text-center text-[.72rem] font-extrabold" aria-live="polite">${m.hints ? `التلميحات المستعملة: ${m.hints} · سيُخصم ${m.hints*12} نقطة عند النهاية` : ''}</p>`;
+  $$('button[data-pos]', $('mini-body')).forEach(btn => btn.addEventListener('click', () => pickTimeline(Number(btn.getAttribute('data-pos')))));
+  $('hint-btn').addEventListener('click', hintTimeline);
+}
+function pickTimeline(pos){
+  const ch = CHAPTERS.find(c => c.id === run.chapterId);
+  const m = run.mini;
+  const chosen = m.shuffled[pos];
+  const expected = ch.mini.events[m.picked.length];
+  if (chosen === expected){
+    const gained = Math.max(8, 20 - 4*m.currentWrong);
+    run.miniScore += gained;
+    m.picked.push(chosen);
+    m.shuffled.splice(pos,1);
+    m.currentWrong = 0;
+    playSound('correct'); vibrate(24);
+    if (m.picked.length >= ch.mini.events.length){ finishMini(); return; }
+    renderTimeline(ch);
+    $('mini-score').textContent = run.miniScore;
+    const fb = $('mini-feedback'); if (fb){ fb.textContent = `موضع صحيح · +${gained} نقطة`; fb.className = 'mt-2.5 min-h-[1.4rem] text-center text-[.74rem] font-black text-emerald-700'; }
+  } else {
+    m.mistakes++; m.currentWrong++;
+    const btn = $('mini-body').querySelector(`button[data-pos="${pos}"]`);
+    if (btn){ btn.classList.add('shake','!border-red-700','!bg-red-50'); setTimeout(() => btn.classList.remove('shake','!border-red-700','!bg-red-50'), 470); }
+    const fb = $('mini-feedback');
+    if (fb){ fb.textContent = 'هذا الحدث ليس الموالي زمنيا · قارن التواريخ جيدا'; fb.className = 'mt-2.5 min-h-[1.4rem] text-center text-[.73rem] font-extrabold text-red-800'; }
+    playSound('wrong'); vibrate([35,45,35]);
+  }
+}
+function hintTimeline(){
+  const ch = CHAPTERS.find(c => c.id === run.chapterId);
+  const m = run.mini;
+  const expected = ch.mini.events[m.picked.length];
+  const idx = m.shuffled.indexOf(expected);
+  const btn = $('mini-body').querySelector(`button[data-pos="${idx}"]`);
+  if (btn){ btn.classList.add('hint-glow'); setTimeout(() => btn.classList.remove('hint-glow'), 1250); }
+  m.hints++;
+  playSound('hint');
+  const fb = $('mini-feedback');
+  if (fb){ fb.textContent = `الحدث الموالي مبرز ذهبيا · تلميح ${m.hints} (-12 عند النهاية)`; fb.className = 'mt-2.5 min-h-[1.4rem] text-center text-[.73rem] font-extrabold text-amber-900'; }
+}
+function renderMatch(ch){
+  const m = run.mini;
+  if (m.matched.length >= ch.mini.pairs.length){ finishMini(); return; }
+  miniHeader(ch, (m.matched.length / ch.mini.pairs.length) * 100, `طابقت ${m.matched.length} من ${ch.mini.pairs.length}`);
+  const pairById = id => ch.mini.pairs.find(p => p.id === id);
+  $('mini-body').innerHTML = `
+   <p class="mb-2.5 text-center text-[.73rem] font-bold text-stone-600 sm:text-[.78rem]">اختر بطاقة من العمود الأول، ثم الدلالة المطابقة من العمود الثاني</p>
+   <div class="grid gap-3 md:grid-cols-2" aria-label="لعبة المطابقة">
+    <div><h3 class="mb-2 text-center font-kufi text-[.76rem] font-bold text-forest-950">الوثيقة / الحدث</h3>
+     <div class="space-y-2">${m.leftOrder.map(id => { const p=pairById(id), done=m.matched.includes(id), sel=m.selectedLeft===id; return `<button data-left="${id}" ${done?'disabled':''} class="match-btn w-full rounded-xl border-[1.5px] border-[#c9a968]/65 bg-white px-3 py-2.5 text-right text-[.7rem] font-extrabold sm:text-[.75rem] ${sel?'selected':''} ${done?'matched':''}" aria-label="${done?'تمت مطابقة: ':'اختر: '}${p.left}" aria-pressed="${sel}">${done?'✓ ':''}${p.left}</button>`; }).join('')}</div>
+    </div>
+    <div><h3 class="mb-2 text-center font-kufi text-[.76rem] font-bold text-forest-950">الدلالة / النتيجة</h3>
+     <div class="space-y-2">${m.rightOrder.map(id => { const p=pairById(id), done=m.matched.includes(id); return `<button data-right="${id}" ${done?'disabled':''} class="match-btn w-full rounded-xl border-[1.5px] border-[#c9a968]/65 bg-white px-3 py-2.5 text-right text-[.7rem] font-extrabold sm:text-[.75rem] ${done?'matched':''}" aria-label="${done?'تمت مطابقة: ':'طابق مع: '}${p.right}">${done?'✓ ':''}${p.right}</button>`; }).join('')}</div>
+    </div>
+   </div>
+   <p id="mini-feedback" class="mt-2.5 min-h-[1.4rem] text-center text-[.72rem] font-extrabold" aria-live="polite"></p>`;
+  $$('button[data-left]', $('mini-body')).forEach(btn => btn.addEventListener('click', () => selectMatchLeft(btn.getAttribute('data-left'))));
+  $$('button[data-right]', $('mini-body')).forEach(btn => btn.addEventListener('click', () => selectMatchRight(btn.getAttribute('data-right'))));
+}
+function selectMatchLeft(id){
+  if (run.mini.matched.includes(id)) return;
+  run.mini.selectedLeft = id;
+  playSound('click');
+  renderMatch(CHAPTERS.find(c => c.id === run.chapterId));
+  const fb = $('mini-feedback'); if (fb){ fb.textContent = 'الآن اختر الدلالة المطابقة من العمود الثاني'; fb.className = 'mt-2.5 min-h-[1.4rem] text-center text-[.72rem] font-extrabold text-terra-dark'; }
+}
+function selectMatchRight(rightId){
+  const ch = CHAPTERS.find(c => c.id === run.chapterId);
+  const m = run.mini;
+  if (m.matched.includes(rightId)) return;
+  if (!m.selectedLeft){ toast('اختر أولا بطاقة من العمود الأول'); return; }
+  const leftId = m.selectedLeft;
+  const fb = $('mini-feedback');
+  if (leftId === rightId){
+    const wrongs = m.pairWrong[leftId] || 0;
+    const gained = Math.max(8, 20 - 4*wrongs);
+    run.miniScore += gained;
+    m.matched.push(leftId);
+    m.selectedLeft = null;
+    playSound('correct'); vibrate(24);
+    if (m.matched.length >= ch.mini.pairs.length){ finishMini(); return; }
+    renderMatch(ch);
+    const f2 = $('mini-feedback'); if (f2){ f2.textContent = `مطابقة صحيحة · +${gained} نقطة`; f2.className = 'mt-2.5 min-h-[1.4rem] text-center text-[.75rem] font-black text-emerald-700'; }
+    $('mini-score').textContent = run.miniScore;
+  } else {
+    m.mistakes++; m.pairWrong[leftId] = (m.pairWrong[leftId] || 0) + 1;
+    playSound('wrong'); vibrate([35,45,35]);
+    if (fb){ fb.textContent = 'غير مطابق · أعد قراءة الوثيقة ثم حاول ثانية'; fb.className = 'mt-2.5 min-h-[1.4rem] text-center text-[.73rem] font-extrabold text-red-800'; }
+    const rbtn = $('mini-body').querySelector(`button[data-right="${rightId}"]`);
+    if (rbtn){ rbtn.classList.add('shake','!border-red-700','!bg-red-50'); setTimeout(() => rbtn.classList.remove('shake','!border-red-700','!bg-red-50'), 470); }
+  }
+}
+function finishMini(){
+  if (!run || run.miniDone) return;
+  if (run.mini.type === 'timeline' && run.mini.hints){
+    run.miniScore = Math.max(0, run.miniScore - run.mini.hints*12);
+  }
+  run.miniDone = true;
+  clearMiniTimer();
+  $('mini-skip').classList.add('hidden');
+  renderMiniComplete();
+  playSound('win');
+}
+function renderMiniComplete(){
+  const ch = CHAPTERS.find(c => c.id === run.chapterId);
+  const pct = Math.round(run.miniScore / run.miniMax * 100);
+  miniHeader(ch, 100, 'اكتملت المهمة');
+  $('mini-score').textContent = run.miniScore;
+  $('mini-body').innerHTML = `
+   <div class="mx-auto max-w-xl py-3 text-center sm:py-5">
+    <div class="pop mx-auto grid h-16 w-16 place-items-center rounded-full bg-emerald-700 text-white shadow-lg sm:h-[4.6rem] sm:w-[4.6rem]">${checkIcon()}</div>
+    <h3 class="mt-3.5 font-kufi text-[1.28rem] font-bold text-forest-950 sm:text-[1.42rem]">اكتملت المهمة!</h3>
+    <p class="mt-1.5 text-[.79rem] font-semibold text-stone-600">رصيد المهمة <strong class="text-terra-dark">${run.miniScore} / ${run.miniMax}</strong> نقطة · إتقان ${pct}%${run.mini.mistakes ? ` · ${run.mini.mistakes} محاولة خاطئة` : ' · دون أي خطأ'}</p>
+    <p class="mx-auto mt-2 max-w-md text-[.7rem] leading-6 text-stone-500">الآن اختبار المحطة: 6 أسئلة، لكل جواب صحيح 100 نقطة مع مكافأة سلسلة تصل إلى +60.</p>
+    <div class="mt-4 grid gap-2 sm:grid-cols-[1fr_auto]">
+     <button id="mini-to-quiz" class="flex h-12 items-center justify-center gap-2 rounded-xl bg-forest-950 font-kufi text-[.82rem] font-bold text-parchment-50 transition hover:bg-forest-700" aria-label="انتقل إلى اختبار المحطة">ابدأ الاختبار ${arrowLeft()}</button>
+     <button id="mini-retry" class="h-12 rounded-xl border border-[#b99a5d]/45 bg-white px-4 text-[.75rem] font-extrabold text-forest-950 transition hover:bg-parchment-100" aria-label="أعد المهمة لتحسين رصيدك">إعادة المهمة</button>
+    </div>
+   </div>`;
+  $('mini-to-quiz').addEventListener('click', () => { playSound('flip'); startQuiz(false); });
+  $('mini-retry').addEventListener('click', () => { playSound('click'); startMini(); });
+}
+
+/* ═══════════ اختبار المحطة ═══════════ */
+const LETTERS = ['أ','ب','ج','د'];
+function prepareOptions(q){ return shuffle(q.options.map((text, idx) => ({text, correct: idx === q.correct}))); }
+function startQuiz(skipMini){
+  const ch = CHAPTERS.find(c => c.id === currentChapterId);
+  if (!run){
+    run = {chapterId:ch.id, miniScore:0, miniMax:getMiniMax(ch), mini:{type:ch.mini.type,mistakes:0,hints:0}, qIndex:0, prepared:{}, streak:0, bestStreak:0, correctCount:0, quizPoints:0, answered:false, lifelineUsed:false, lifelineCurrent:false, currentOptions:[], wrongQuestions:[], miniDone:true};
+  }
+  if (skipMini){ run.miniScore = 0; run.miniDone = true; }
+  run.qIndex = 0; run.prepared = {}; run.streak = 0; run.bestStreak = 0; run.correctCount = 0; run.quizPoints = 0;
+  run.answered = false; run.lifelineUsed = false; run.lifelineCurrent = false; run.wrongQuestions = [];
+  clearMiniTimer();
+  showScreen('quiz');
+  renderQuizQuestion();
+  if (skipMini) toast('تجاوزت المهمة · رصيدها 0، ويمكنك إعادتها لاحقا');
+}
+function renderQuizQuestion(){
+  const ch = CHAPTERS.find(c => c.id === run.chapterId);
+  const q = ch.quiz[run.qIndex];
+  if (!run.prepared[run.qIndex]) run.prepared[run.qIndex] = prepareOptions(q);
+  run.currentOptions = run.prepared[run.qIndex];
+  run.answered = false; run.lifelineCurrent = false;
+  $('quiz-kicker').textContent = 'اختبار · المحطة ' + ch.no + ' · ' + ch.short;
+  $('quiz-count').textContent = `السؤال ${run.qIndex+1} من ${ch.quiz.length}`;
+  $('quiz-mini-chip').textContent = `المهمة: ${run.miniScore}/${run.miniMax}`;
+  $('quiz-score').textContent = run.quizPoints;
+  $('quiz-streak').innerHTML = `🔥 <b>${run.streak}</b>`;
+  $('quiz-progress').style.width = ((run.qIndex / ch.quiz.length) * 100 + 7) + '%';
+  const life = $('lifeline-btn');
+  life.disabled = run.lifelineUsed;
+  life.innerHTML = run.lifelineUsed
+    ? 'تم استعمال المساعدة'
+    : '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M12 3v18M3 12h18"/><circle cx="12" cy="12" r="8.5"/></svg> استبعاد خيارين · مرة واحدة';
+  $('quiz-body').innerHTML = `
+   <div class="flex items-start gap-2.5 sm:gap-3.5">
+    <span class="grid h-10 w-10 flex-none place-items-center rounded-2xl bg-forest-950 font-kufi text-[.8rem] font-black text-gold-soft sm:h-11 sm:w-11" aria-hidden="true">${run.qIndex+1}</span>
+    <h3 class="pt-0.5 font-kufi text-[1.03rem] font-bold leading-8 text-forest-950 sm:text-[1.24rem] sm:leading-9">${q.q}</h3>
+   </div>
+   ${q.source ? `<blockquote class="mt-3 rounded-xl border-r-4 border-terra bg-[#f8eedb] px-3.5 py-2.5 font-serifar text-[1.02rem] font-semibold leading-8 text-[#4b321d] sm:text-[1.12rem]">${q.source}</blockquote>` : ''}
+   <div id="options-wrap" class="mt-3.5 grid gap-2 sm:grid-cols-2" role="group" aria-label="الخيارات الأربعة">
+    ${run.currentOptions.map((o,i) => `<button data-opt="${i}" class="opt" aria-label="الخيار ${LETTERS[i]}: ${o.text}"><span class="letter" aria-hidden="true">${LETTERS[i]}</span><span class="flex-1 text-[.78rem] font-bold leading-6 sm:text-[.84rem]">${o.text}</span><span class="mark flex-none" aria-hidden="true"></span></button>`).join('')}
+   </div>
+   <div id="quiz-feedback" class="mt-3 hidden rounded-2xl border px-3.5 py-3" aria-live="assertive"></div>
+   <div class="mt-3 flex items-center justify-between gap-3">
+    <span class="text-[.63rem] font-semibold text-stone-500 sm:text-[.67rem]">اختصارات لوحة المفاتيح: 1–4 للإجابة · Enter للتالي</span>
+    <button id="next-q" class="hidden h-11 flex-none items-center gap-2 rounded-xl bg-terra-dark px-4 font-kufi text-[.75rem] font-bold text-white transition hover:bg-terra sm:text-[.8rem]" aria-label="${run.qIndex === ch.quiz.length-1 ? 'أنهِ المحطة واعرض النتيجة' : 'انتقل إلى السؤال التالي'}">${run.qIndex === ch.quiz.length-1 ? 'أنهِ المحطة' : 'التالي'}${arrowLeft()}</button>
+   </div>`;
+  $$('button[data-opt]', $('quiz-body')).forEach(btn => btn.addEventListener('click', () => chooseQuizOption(Number(btn.getAttribute('data-opt')))));
+  $('next-q').addEventListener('click', nextQuizQuestion);
+}
+function useLifeline(){
+  if (!run || run.answered || run.lifelineUsed || activeScreen !== 'quiz') return;
+  const wrongIndexes = run.currentOptions.map((o,i) => o.correct ? -1 : i).filter(i => i >= 0);
+  const remove = shuffle(wrongIndexes).slice(0,2);
+  $$('button[data-opt]', $('quiz-body')).forEach(btn => {
+    const i = Number(btn.getAttribute('data-opt'));
+    if (remove.includes(i)){ btn.disabled = true; btn.classList.add('dim'); const mk=btn.querySelector('.mark'); if(mk) mk.innerHTML = '<span class="text-[.62rem] font-black text-stone-500">مستبعد</span>'; }
+  });
+  run.lifelineUsed = true; run.lifelineCurrent = true;
+  const life = $('lifeline-btn'); life.disabled = true; life.textContent = 'تم استبعاد خيارين · −25';
+  playSound('hint');
+  toast('استُبعد خياران · سيُخصم 25 من مكافأة هذا الجواب الصحيح');
+}
+function chooseQuizOption(index){
+  if (run.answered) return;
+  const ch = CHAPTERS.find(c => c.id === run.chapterId);
+  const q = ch.quiz[run.qIndex];
+  const opt = run.currentOptions[index];
+  run.answered = true;
+  const buttons = $$('button[data-opt]', $('quiz-body'));
+  buttons.forEach((btn,i) => {
+    btn.disabled = true;
+    const o = run.currentOptions[i];
+    const mark = btn.querySelector('.mark');
+    if (o.correct){ btn.classList.add('correct'); btn.classList.remove('dim'); if(mark) mark.innerHTML = `<span class="grid h-7 w-7 place-items-center rounded-full bg-emerald-700 text-white">${checkIcon()}</span>`; }
+    else if (i === index){ btn.classList.add('wrong'); btn.classList.remove('dim'); if(mark) mark.innerHTML = `<span class="grid h-7 w-7 place-items-center rounded-full bg-red-700 text-white">${crossIcon()}</span>`; }
+    else btn.classList.add('dim');
+  });
+  let gained = 0;
+  if (opt.correct){
+    run.streak++; run.bestStreak = Math.max(run.bestStreak, run.streak);
+    const bonus = Math.min((run.streak-1)*15, 60);
+    gained = Math.max(45, 100 + bonus - (run.lifelineCurrent ? 25 : 0));
+    run.quizPoints += gained; run.correctCount++;
+    recordMistake(q.id, true);
+    playSound('correct'); vibrate(30);
+  } else {
+    run.streak = 0;
+    if (!run.wrongQuestions.includes(q.id)) run.wrongQuestions.push(q.id);
+    recordMistake(q.id, false);
+    playSound('wrong'); vibrate([40,55,40]);
+  }
+  saveState();
+  $('quiz-score').textContent = run.quizPoints;
+  $('quiz-streak').innerHTML = `🔥 <b>${run.streak}</b>`;
+  $('quiz-progress').style.width = (((run.qIndex+1) / ch.quiz.length) * 100) + '%';
+  const fb = $('quiz-feedback');
+  fb.classList.remove('hidden');
+  fb.className = `mt-3 rounded-2xl border px-3.5 py-3 ${opt.correct ? 'border-emerald-800/25 bg-emerald-50' : 'border-red-800/25 bg-red-50'}`;
+  fb.innerHTML = `
+   <div class="flex flex-wrap items-center justify-between gap-2">
+    <strong class="text-[.8rem] ${opt.correct ? 'text-emerald-950' : 'text-red-950'}">${opt.correct ? 'إجابة صحيحة' : 'إجابة خاطئة · الجواب الصحيح: ' + q.options[q.correct]}</strong>
+    ${opt.correct ? `<span class="pop rounded-full bg-emerald-800 px-2.5 py-1 font-kufi text-[.72rem] font-black text-white">+${gained}</span>` : '<span class="rounded-full bg-red-900/10 px-2.5 py-1 text-[.67rem] font-black text-red-900">انكسرت السلسلة</span>'}
+   </div>
+   <p class="mt-1.5 text-[.72rem] font-semibold leading-6 text-stone-700 sm:text-[.76rem]"><b>لماذا؟</b> ${q.why}</p>`;
+  const next = $('next-q');
+  next.classList.remove('hidden'); next.classList.add('flex');
+  next.focus({preventScroll:true});
+}
+function nextQuizQuestion(){
+  const ch = CHAPTERS.find(c => c.id === run.chapterId);
+  if (!run.answered){ toast('اختر جوابا أولا'); return; }
+  playSound('click');
+  if (run.qIndex >= ch.quiz.length - 1){ finishStation(); return; }
+  run.qIndex++;
+  renderQuizQuestion();
+}
+function finishStation(){
+  const ch = CHAPTERS.find(c => c.id === run.chapterId);
+  const miniRatio = run.miniMax ? run.miniScore / run.miniMax : 0;
+  const quizRatio = run.correctCount / ch.quiz.length;
+  const performance = miniRatio*.35 + quizRatio*.65;
+  const stars = performance >= .85 ? 3 : (performance >= .60 ? 2 : 1);
+  const earned = Math.round(run.miniScore + run.quizPoints);
+  const old = state.best[ch.id];
+  const improved = !old || earned > (old.score || 0);
+  state.best[ch.id] = {
+    completed:true,
+    score: Math.max(earned, old ? (old.score||0) : 0),
+    stars: Math.max(stars, old ? (old.stars||0) : 0),
+    correct: Math.max(run.correctCount, old ? (old.correct||0) : 0),
+    mini: Math.max(run.miniScore, old ? (old.mini||0) : 0)
+  };
+  state.gamesPlayed = (state.gamesPlayed || 0) + 1;
+  saveState();
+  renderResult(ch, stars, earned, performance, improved);
+  showScreen('result');
+  if (stars >= 2){ confetti(); playSound('win'); } else playSound('flip');
+}
+function renderResult(ch, stars, earned, performance, improved){
+  const next = CHAPTERS[CHAPTERS.indexOf(ch)+1];
+  const wrongList = run.wrongQuestions.map(id => ch.quiz.find(q => q.id === id)).filter(Boolean);
+  const allNow = allComplete();
+  $('result-content').innerHTML = `
+   <div class="overflow-hidden rounded-[1.8rem] border border-[#c9a968]/55 bg-[#fffdf6] shadow-2xl">
+    <div class="relative px-5 pb-5 pt-6 text-center sm:px-8 sm:pt-7" style="background:linear-gradient(160deg,${ch.soft},#fffbef 72%)">
+     <p class="text-[.68rem] font-extrabold uppercase tracking-[.2em]" style="color:${ch.color}">نتيجة المحطة ${ch.no} · ${ch.short}</p>
+     <div class="pop mt-3 flex items-center justify-center gap-2" aria-label="${stars} من 3 نجوم">${starsHTML(stars,44)}</div>
+     <h1 class="mt-2.5 font-kufi text-[1.7rem] font-bold text-forest-950 sm:text-[2.1rem]">${stars === 3 ? 'إتقان رائع!' : stars === 2 ? 'أحسنت · محطة ناجحة' : 'اكتملت · تحتاج مراجعة'}</h1>
+     ${improved ? '<p class="mx-auto mt-1.5 inline-flex rounded-full bg-terra px-3 py-1 text-[.67rem] font-black text-white">★ رصيد قياسي جديد</p>' : ''}
+     <p class="mx-auto mt-2 max-w-xl text-[.76rem] font-semibold leading-6 text-stone-600">${stars === 3 ? 'أنت جاهز لأسئلة الامتحان الوطني في هذا المحور.' : 'راجع الأخطاء أدناه ثم أعد المحطة لرفع النجوم والرصيد.'}</p>
+    </div>
+    <div class="p-5 sm:p-7">
+     <div class="grid grid-cols-2 gap-2.5 text-center sm:grid-cols-4" aria-label="تفاصيل النتيجة">
+      <div class="rounded-2xl bg-parchment-100 p-3"><b class="font-kufi text-xl text-forest-950">${earned}</b><small class="block text-[.62rem] font-bold text-stone-500">رصيد هذه المحاولة</small></div>
+      <div class="rounded-2xl bg-parchment-100 p-3"><b class="font-kufi text-xl text-forest-950">${run.correctCount}/6</b><small class="block text-[.62rem] font-bold text-stone-500">أجوبة اختبار صحيحة</small></div>
+      <div class="rounded-2xl bg-parchment-100 p-3"><b class="font-kufi text-xl text-forest-950">${run.miniScore}</b><small class="block text-[.62rem] font-bold text-stone-500">من ${run.miniMax} نقطة مهمة</small></div>
+      <div class="rounded-2xl bg-parchment-100 p-3"><b class="font-kufi text-xl text-forest-950">${run.bestStreak}</b><small class="block text-[.62rem] font-bold text-stone-500">أفضل سلسلة متتالية</small></div>
+     </div>
+     ${wrongList.length ? `
+      <h2 class="mt-5 font-kufi text-[.92rem] font-bold text-red-950">راجع أخطاء هذه المحاولة</h2>
+      <ul class="mt-2 space-y-2">${wrongList.map(q => `<li class="rounded-xl border border-red-900/15 bg-red-50/70 px-3.5 py-2.5 text-[.72rem] leading-6"><strong>${q.q}</strong><br><span class="font-extrabold text-emerald-900">الجواب: ${q.options[q.correct]}</span><br><span class="text-stone-600">${q.why}</span></li>`).join('')}</ul>`
+     : '<p class="mt-4 rounded-xl border border-emerald-800/20 bg-emerald-50 px-3.5 py-2.5 text-center text-[.75rem] font-extrabold text-emerald-950">علامة كاملة في الاختبار · لا توجد أخطاء للمراجعة</p>'}
+     <div class="mt-5 grid gap-2.5 sm:grid-cols-[1fr_auto_auto]">
+      ${allNow ? '<button id="result-final" class="flex h-12 items-center justify-center gap-2 rounded-xl bg-gold font-kufi text-[.8rem] font-black text-forest-950 transition hover:brightness-105">افتح الامتحان النهائي · 12 سؤالا</button>' : (next ? `<button id="result-next" class="flex h-12 items-center justify-center gap-2 rounded-xl bg-forest-950 font-kufi text-[.8rem] font-bold text-parchment-50 transition hover:bg-forest-700">المحطة التالية: ${next.short}${arrowLeft()}</button>` : '')}
+      <button id="result-retry" class="h-12 rounded-xl border border-[#b99a5d]/45 bg-white px-4 text-[.75rem] font-extrabold text-forest-950 transition hover:bg-parchment-100">إعادة المحطة</button>
+      <button id="result-map" class="h-12 rounded-xl border border-[#b99a5d]/45 bg-white px-4 text-[.75rem] font-extrabold text-forest-950 transition hover:bg-parchment-100">الخريطة</button>
+     </div>
+    </div>
+   </div>`;
+  const nx = $('result-next'); if (nx) nx.addEventListener('click', () => { playSound('click'); openBrief(next.id); });
+  const fin = $('result-final'); if (fin) fin.addEventListener('click', () => { playSound('click'); startFinal(); });
+  $('result-retry').addEventListener('click', () => { playSound('click'); openBrief(ch.id); });
+  $('result-map').addEventListener('click', () => { playSound('click'); showScreen('map'); });
+}
+
+/* ═══════════ الامتحان النهائي ═══════════ */
+function startFinal(){
+  if (!allComplete()){ toast('أكمل المحطات الأربع أولا لفتح الامتحان النهائي'); showScreen('map'); return; }
+  finalRun = {
+    prepared: FINAL_QUESTIONS.map(q => prepareOptions(q)),
+    answers: FINAL_QUESTIONS.map(() => null),
+    index:0, finished:false
+  };
+  showScreen('final');
+  renderFinalQuestion();
+}
+function renderFinalQuestion(){
+  const i = finalRun.index, q = FINAL_QUESTIONS[i], opts = finalRun.prepared[i];
+  const answeredCount = finalRun.answers.filter(a => a !== null).length;
+  $('final-body').innerHTML = `
+   <div class="mb-3 flex flex-wrap items-center justify-between gap-2">
+    <button id="final-quit" class="flex h-10 items-center gap-1.5 rounded-full border border-[#b99a5d]/35 bg-white/70 px-3.5 text-[.68rem] font-extrabold text-forest-950 transition hover:bg-white" aria-label="غادر الامتحان وعُد إلى الخريطة دون تسليم">${arrowRight()} الخريطة</button>
+    <div class="flex items-center gap-2"><span class="rounded-full border border-forest-900/20 bg-[#e8f4ef] px-3 py-2 text-[.68rem] font-black text-forest-950">${answeredCount}/12 مجابة</span><span class="hidden rounded-full border border-terra/25 bg-[#fff3df] px-3 py-2 text-[.67rem] font-extrabold text-terra-dark sm:inline">النجاح 9/12 · دون تصحيح فوري</span></div>
+   </div>
+   <div class="grid gap-3.5 lg:grid-cols-12">
+    <div class="rounded-[1.7rem] border border-[#c9a968]/50 bg-[#fffdf7] p-4 shadow-card sm:p-6 lg:col-span-9">
+     <div class="flex items-center justify-between border-b border-dashed border-[#bda066]/45 pb-3">
+      <div><p class="text-[.65rem] font-extrabold text-terra-dark sm:text-[.71rem]">الامتحان النهائي الشامل · كل المحاور</p><h1 class="mt-1 font-kufi text-[1.06rem] font-bold text-forest-950 sm:text-[1.18rem]">السؤال ${i+1} <span class="text-stone-400">/ 12</span></h1></div>
+      <span class="grid h-11 w-11 place-items-center rounded-full border-2 border-gold/50 bg-[#fff4b7] font-kufi text-[.83rem] font-black text-[#684a13]" aria-hidden="true">${i+1}</span>
+     </div>
+     <h2 class="mt-4 font-kufi text-[1.08rem] font-bold leading-8 text-forest-950 sm:text-[1.28rem] sm:leading-9">${q.q}</h2>
+     ${q.source ? `<blockquote class="mt-3 rounded-xl border-r-4 border-terra bg-[#f8eedb] px-3.5 py-2.5 font-serifar text-[1.03rem] font-semibold leading-8 text-[#4b321d]">${q.source}</blockquote>` : ''}
+     <div class="mt-3.5 grid gap-2 sm:grid-cols-2" role="group" aria-label="خيارات السؤال ${i+1}">
+      ${opts.map((o,oi) => `<button data-final-opt="${oi}" class="opt ${finalRun.answers[i]===oi?'selected':''}" aria-pressed="${finalRun.answers[i]===oi}" aria-label="الخيار ${LETTERS[oi]}: ${o.text}"><span class="letter">${LETTERS[oi]}</span><span class="flex-1 text-[.78rem] font-bold leading-6 sm:text-[.84rem]">${o.text}</span></button>`).join('')}
+     </div>
+     <div class="mt-4 flex items-center justify-between gap-2.5">
+      <button id="final-prev" ${i===0?'disabled':''} class="h-11 rounded-xl border border-stone-300 bg-white px-3.5 text-[.72rem] font-extrabold text-stone-700 transition hover:bg-stone-50 disabled:cursor-not-allowed disabled:opacity-35 sm:px-5" aria-label="السؤال السابق">السابق</button>
+      <button id="final-next" class="flex h-11 items-center gap-2 rounded-xl ${i===11?'bg-gold text-forest-950':'bg-forest-950 text-parchment-50'} px-4 font-kufi text-[.75rem] font-bold transition hover:brightness-105 sm:px-5 sm:text-[.8rem]" aria-label="${i===11?'سلّم ورقة الامتحان واعرض النتيجة':'السؤال التالي'}">${i===11?'سلّم الورقة ✓':'التالي'}${i===11?'':arrowLeft()}</button>
+     </div>
+    </div>
+    <aside class="rounded-[1.7rem] border border-[#c9a968]/40 bg-[#f8eed8] p-3.5 lg:col-span-3" aria-label="لوحة أسئلة الامتحان">
+     <h3 class="text-center font-kufi text-[.73rem] font-bold text-forest-950">ورقة الإجابة</h3>
+     <div class="mt-2.5 grid grid-cols-6 gap-1.5 lg:grid-cols-4">
+      ${FINAL_QUESTIONS.map((_,pi) => `<button data-jump="${pi}" class="grid h-10 place-items-center rounded-xl border text-[.7rem] font-black transition ${pi===i?'border-terra bg-terra text-white ring-2 ring-gold/60':finalRun.answers[pi]!==null?'border-emerald-800/30 bg-emerald-100 text-emerald-950':'border-stone-300 bg-white text-stone-500'}" aria-label="السؤال ${pi+1}${finalRun.answers[pi]!==null?' · تمت الإجابة':' · دون إجابة'}${pi===i?' · الحالي':''}" aria-current="${pi===i?'step':'false'}">${pi+1}</button>`).join('')}
+     </div>
+     <p class="mt-2.5 text-center text-[.6rem] font-semibold leading-5 text-stone-600">الأخضر: مجابة · البرتقالي: الحالية<br>يمكنك التنقل بحرية قبل التسليم</p>
+    </aside>
+   </div>`;
+  $('final-quit').addEventListener('click', () => { playSound('click'); toast('غادرت الامتحان دون تسليم · لم تُحسب نتيجة'); showScreen('map'); });
+  $$('button[data-final-opt]', $('final-body')).forEach(btn => btn.addEventListener('click', () => { finalRun.answers[i] = Number(btn.getAttribute('data-final-opt')); playSound('flip'); renderFinalQuestion(); }));
+  $$('button[data-jump]', $('final-body')).forEach(btn => btn.addEventListener('click', () => { finalRun.index = Number(btn.getAttribute('data-jump')); playSound('click'); renderFinalQuestion(); }));
+  $('final-prev').addEventListener('click', () => { if (finalRun.index > 0){ finalRun.index--; playSound('click'); renderFinalQuestion(); } });
+  $('final-next').addEventListener('click', finalNext);
+}
+function finalNext(){
+  if (finalRun.index < FINAL_QUESTIONS.length - 1){ finalRun.index++; playSound('click'); renderFinalQuestion(); return; }
+  const missing = finalRun.answers.findIndex(a => a === null);
+  if (missing >= 0){
+    toast(`السؤال ${missing+1} ما زال دون إجابة · أكمل الورقة قبل التسليم`);
+    finalRun.index = missing; renderFinalQuestion(); return;
+  }
+  submitFinal();
+}
+function submitFinal(){
+  let correct = 0;
+  FINAL_QUESTIONS.forEach((q,i) => {
+    const chosen = finalRun.prepared[i][finalRun.answers[i]];
+    const ok = !!(chosen && chosen.correct);
+    if (ok) correct++;
+    recordMistake(q.id, ok);
+  });
+  const passed = correct >= 9;
+  const points = correct*125 + (passed ? 150 : 0);
+  state.finalBest = Math.max(state.finalBest || 0, points);
+  state.finalPassed = state.finalPassed || passed;
+  state.gamesPlayed = (state.gamesPlayed || 0) + 1;
+  finalRun.finished = true; finalRun.correct = correct; finalRun.points = points; finalRun.passed = passed;
+  saveState();
+  renderFinalResult();
+  showScreen('final-result');
+  if (passed){ confetti(); playSound('win'); } else playSound('lose');
+}
+function gradeLabel(n){
+  if (n === 12) return 'ممتازة · علامة كاملة';
+  if (n >= 10) return 'جيدة جدا';
+  if (n === 9) return 'ناجح · بفارق نقطة';
+  return 'دون عتبة النجاح';
+}
+function renderFinalResult(){
+  const n = finalRun.correct, passed = finalRun.passed;
+  const today = new Intl.DateTimeFormat('ar-MA', {day:'numeric', month:'long', year:'numeric'}).format(new Date());
+  const name = (state.name || $('player-name').value || '').trim() || 'رحّال المعرفة';
+  $('final-result-content').innerHTML = `
+   <div class="rounded-[1.8rem] border border-[#c9a968]/55 bg-[#fffdf6] p-5 text-center shadow-2xl sm:p-7">
+    <p class="text-[.68rem] font-extrabold uppercase tracking-[.2em] text-terra-dark">النتيجة النهائية · الامتحان الشامل</p>
+    <div class="mx-auto mt-3.5 grid h-28 w-28 place-items-center rounded-full border-[7px] ${passed?'border-emerald-700 bg-emerald-50':'border-red-800 bg-red-50'} sm:h-32 sm:w-32" role="img" aria-label="النتيجة ${n} من 12">
+     <div><strong class="font-kufi text-[1.72rem] font-black ${passed?'text-emerald-950':'text-red-950'}">${n}<small class="text-[.95rem]">/12</small></strong></div>
+    </div>
+    <h1 class="mt-3.5 font-kufi text-[1.65rem] font-bold text-forest-950 sm:text-[1.95rem]">${passed ? 'مبروك · نجحت في الامتحان' : 'لم تبلغ عتبة 9/12 بعد'}</h1>
+    <p class="mt-1.5 text-[.82rem] font-extrabold ${passed?'text-emerald-800':'text-red-800'}">${gradeLabel(n)} · ${finalRun.points} نقطة</p>
+    <p class="mx-auto mt-2 max-w-xl text-[.73rem] font-semibold leading-6 text-stone-600">${passed ? 'أثبتّ إتقانك للمحاور الأربعة: الحماية، الحرب العالمية الثانية، سقوط العثمانية والانتداب، والقضية الفلسطينية.' : 'راجع بطاقات الدروس ودفتر الأخطاء، ثم أعد الامتحان. المحطات تبقى منجزة ولا تُمسح.'}</p>
+    ${passed ? `
+    <div id="certificate" class="mx-auto mt-5 max-w-3xl border-[5px] border-double border-[#9a6d24] bg-[#fff9df] p-4 text-center text-[#33250d] sm:p-6" aria-label="شهادة إتمام تفاعلية">
+     <div class="flex items-center justify-between border-b border-[#b98a37]/40 pb-3">
+      <span class="font-kufi text-[.7rem] font-bold sm:text-[.78rem]">قَافِلَةُ الذَّاكِرَة</span>
+      <svg viewBox="0 0 100 100" class="h-12 w-12 sm:h-14 sm:w-14" aria-hidden="true"><path d="M50 4 62 27.3 86.5 25.2 73.3 46.8 90.2 65.8 64.8 68.1 62.6 93.6 44.5 75.6 24.1 89.9 25.2 64.9 2.3 52.9 23.6 39.7 17 15.6 39.4 25.1Z" fill="#0b423c"/><circle cx="50" cy="50" r="16.5" fill="#bd6338"/><path d="m50 36 4.3 10.2 10.8.3-8.3 7 3.3 10.3L50 58.6l-10.1 5.2 3.3-10.3-8.3-7 10.8-.3Z" fill="#eed06b"/></svg>
+      <span class="font-kufi text-[.7rem] font-bold sm:text-[.78rem]">الوِرْشَةُ التَّفَاعُلِيَّة</span>
+     </div>
+     <p class="mt-3 font-serifar text-[1.28rem] font-bold sm:text-[1.62rem]">شَهَادَةُ إِتْمَامٍ وَمُرَاجَعَة</p>
+     <p class="mt-2 text-[.72rem] sm:text-[.8rem]">تُشهد قافلة الذاكرة بأن التلميذ(ة)</p>
+     <strong class="mt-1.5 block font-kufi text-[1.42rem] text-forest-950 underline decoration-gold decoration-[3px] underline-offset-[7px] sm:text-[1.72rem]">${escapeHTML(name)}</strong>
+     <p class="mx-auto mt-3 max-w-xl text-[.72rem] font-semibold leading-7 sm:text-[.79rem]">أتم بنجاح الامتحان النهائي الشامل في محور «المغرب والمشرق العربي تحت الاستعمار» بمعدل <b>${n}/12</b> — ${gradeLabel(n)} — بتاريخ ${today}.</p>
+     <div class="mt-3.5 flex items-end justify-between border-t border-[#b98a37]/35 pt-3 text-[.58rem] font-bold sm:text-[.65rem]"><span>التوقيع · فريق قافلة الذاكرة</span><span class="seal-ring grid h-14 w-14 rotate-[-7deg] place-items-center rounded-full text-center leading-tight text-[#7b5320] sm:h-16 sm:w-16">مُتْقَن<br>2BAC</span></div>
+     <p class="mt-2 text-[.53rem] opacity-75 sm:text-[.58rem]">شهادة تفاعلية للمراجعة الذاتية وليست وثيقة رسمية</p>
+    </div>` : ''}
+    <div class="no-print mt-5 flex flex-col justify-center gap-2.5 sm:flex-row sm:flex-wrap">
+     ${passed ? '<button id="print-cert" class="h-11 rounded-xl bg-forest-950 px-5 font-kufi text-[.76rem] font-bold text-parchment-50 transition hover:bg-forest-700">طباعة / حفظ PDF</button>' : ''}
+     <button id="final-retry" class="h-11 rounded-xl bg-terra-dark px-5 font-kufi text-[.76rem] font-bold text-white transition hover:bg-terra">${passed ? 'إعادة الامتحان' : 'أعد الامتحان الآن'}</button>
+     <button id="final-review" class="h-11 rounded-xl border border-[#b99a5d]/45 bg-white px-5 text-[.76rem] font-extrabold text-forest-950 transition hover:bg-parchment-100">دفتر الأخطاء (${state.mistakes.length})</button>
+     <button id="final-map" class="h-11 rounded-xl border border-[#b99a5d]/45 bg-white px-5 text-[.76rem] font-extrabold text-forest-950 transition hover:bg-parchment-100">الخريطة</button>
+    </div>
+   </div>
+   <div class="mt-4 rounded-[1.6rem] border border-[#c9a968]/45 bg-[#fffdf6] p-4 sm:p-5" aria-label="التصحيح المفصل للامتحان">
+    <h2 class="font-kufi text-[.98rem] font-bold text-forest-950">التصحيح المفصل · سؤالا بسؤال</h2>
+    <ol class="mt-2.5 space-y-2">
+     ${FINAL_QUESTIONS.map((q,i) => {
+       const chosen = finalRun.prepared[i][finalRun.answers[i]];
+       const ok = chosen && chosen.correct;
+       return `<li class="rounded-xl border ${ok?'border-emerald-800/20 bg-emerald-50/75':'border-red-800/20 bg-red-50/75'} px-3.5 py-2.5 text-[.71rem] leading-6 sm:text-[.74rem]"><strong>${i+1}. ${q.q}</strong><br><span class="${ok?'text-emerald-900':'text-red-900'} font-extrabold">${ok?'✓ جواب صحيح':'✗ جوابك: '+(chosen?chosen.text:'—')+' · الصحيح: '+q.options[q.correct]}</span><br><span class="text-stone-600">${q.why}</span></li>`;
+     }).join('')}
+    </ol>
+   </div>`;
+  const pc = $('print-cert'); if (pc) pc.addEventListener('click', () => { playSound('click'); window.print(); });
+  $('final-retry').addEventListener('click', () => { playSound('click'); startFinal(); });
+  $('final-review').addEventListener('click', () => { playSound('click'); openReview(); });
+  $('final-map').addEventListener('click', () => { playSound('click'); showScreen('map'); });
+}
+
+/* ═══════════ تحدي السرعة «عاصفة الامتحان» ═══════════ */
+function startSpeed(){
+  const pool = shuffle(ALL_QUESTIONS).slice(0,12);
+  speedRun = {
+    questions: pool.map(q => ({q, options:prepareOptions(q)})),
+    index:0, hearts:3, score:0, correct:0, timeLeft:20, timer:null, advanceTimer:null, answered:false, lastTick:20
+  };
+  showScreen('speed');
+  renderSpeedQuestion();
+  startSpeedTimer();
+  playSound('flip');
+}
+function heartsHTML(){
+  let h = '<span class="flex items-center gap-1" aria-label="'+speedRun.hearts+' من 3 محاولات متبقية">';
+  for (let i=0;i<3;i++){
+    h += `<svg width="24" height="24" viewBox="0 0 24 24" fill="${i<speedRun.hearts?'#c83535':'#d8cdbd'}" stroke="${i<speedRun.hearts?'#8f1f1f':'#a99b8a'}" stroke-width="1.4" aria-hidden="true"><path d="M19.8 5.1a5.1 5.1 0 0 0-7.2 0L12 5.7l-.6-.6a5.1 5.1 0 0 0-7.2 7.2L12 20.1l7.8-7.8a5.1 5.1 0 0 0 0-7.2Z"/></svg>`;
+  }
+  return h + '</span>';
+}
+function renderSpeedQuestion(){
+  const item = speedRun.questions[speedRun.index], q = item.q;
+  speedRun.answered = false; speedRun.timeLeft = 20; speedRun.lastTick = 20;
+  $('speed-body').innerHTML = `
+   <div class="mb-2.5 flex items-center justify-between gap-2">
+    <button id="speed-quit" class="flex h-10 items-center gap-1.5 rounded-full border border-[#b99a5d]/35 bg-white/75 px-3 text-[.67rem] font-extrabold text-forest-950 transition hover:bg-white" aria-label="أنهِ التحدي وعُد إلى الخريطة">${arrowRight()} انسحاب</button>
+    <div id="speed-hearts">${heartsHTML()}</div>
+   </div>
+   <div class="rounded-[1.65rem] border border-[#a9443e]/30 bg-[#fffaf3] p-4 shadow-2xl sm:p-6">
+    <div class="flex flex-wrap items-center justify-between gap-2.5 border-b border-dashed border-[#b98a5d]/40 pb-3">
+     <div><p class="text-[.65rem] font-black text-[#8f302d] sm:text-[.71rem]">عاصفة الامتحان · ${q.chapter}</p><h1 class="mt-1 font-kufi text-[.95rem] font-bold text-forest-950 sm:text-[1.05rem]">السؤال ${speedRun.index+1} <span class="text-stone-400">/ 12</span></h1></div>
+     <div class="text-left"><span id="speed-time" class="font-kufi text-[1.62rem] font-black leading-none text-forest-950" aria-live="polite">20.0</span><small class="block text-[.57rem] font-bold text-stone-500">ثانية</small></div>
+    </div>
+    <div class="mt-2.5 h-2 overflow-hidden rounded-full bg-stone-200" aria-hidden="true"><div id="speed-bar" class="h-full rounded-full bg-gradient-to-l from-emerald-700 via-gold to-red-700 transition-none" style="width:100%"></div></div>
+    <h2 class="mt-4 font-kufi text-[1.08rem] font-bold leading-8 text-forest-950 sm:text-[1.3rem] sm:leading-9">${q.q}</h2>
+    ${q.source ? `<blockquote class="mt-2.5 rounded-xl border-r-4 border-terra bg-[#f8eedb] px-3 py-2 font-serifar text-[.98rem] font-semibold leading-7">${q.source}</blockquote>` : ''}
+    <div id="speed-options" class="mt-3.5 grid gap-2 sm:grid-cols-2" role="group" aria-label="خيارات سؤال السرعة">
+     ${item.options.map((o,i) => `<button data-speed-opt="${i}" class="opt" aria-label="الخيار ${LETTERS[i]}: ${o.text}"><span class="letter">${LETTERS[i]}</span><span class="flex-1 text-[.78rem] font-bold leading-6 sm:text-[.84rem]">${o.text}</span><span class="mark"></span></button>`).join('')}
+    </div>
+    <div class="mt-3 flex items-center justify-between">
+     <span class="text-[.64rem] font-bold text-stone-500">الرصيد: <b id="speed-score" class="text-terra-dark">${speedRun.score}</b> نقطة</span>
+     <span id="speed-feedback" class="text-[.7rem] font-black" aria-live="assertive"></span>
+    </div>
+   </div>`;
+  $('speed-quit').addEventListener('click', () => { stopSpeed(); playSound('click'); toast('انسحبت من التحدي · لم تُسجل نتيجة'); showScreen('map'); });
+  $$('button[data-speed-opt]', $('speed-body')).forEach(btn => btn.addEventListener('click', () => speedAnswer(Number(btn.getAttribute('data-speed-opt')))));
+}
+function startSpeedTimer(){
+  if (speedRun.timer) clearInterval(speedRun.timer);
+  speedRun.timer = setInterval(() => {
+    if (!speedRun || speedRun.answered || activeScreen !== 'speed') return;
+    speedRun.timeLeft = Math.max(0, speedRun.timeLeft - .1);
+    const t = $('speed-time'), bar = $('speed-bar');
+    if (t){ t.textContent = speedRun.timeLeft.toFixed(1); t.classList.toggle('text-red-700', speedRun.timeLeft <= 5); }
+    if (bar) bar.style.width = (speedRun.timeLeft/20*100) + '%';
+    const sec = Math.ceil(speedRun.timeLeft);
+    if (speedRun.timeLeft <= 5 && sec !== speedRun.lastTick && sec > 0){ speedRun.lastTick = sec; playSound('tick'); }
+    if (speedRun.timeLeft <= 0){ clearInterval(speedRun.timer); speedRun.timer = null; speedAnswer(-1); }
+  }, 100);
+}
+function speedAnswer(index){
+  if (!speedRun || speedRun.answered) return;
+  speedRun.answered = true;
+  stopSpeedTimerOnly();
+  const item = speedRun.questions[speedRun.index], q = item.q;
+  const chosen = index >= 0 ? item.options[index] : null;
+  const ok = !!(chosen && chosen.correct);
+  const buttons = $$('button[data-speed-opt]', $('speed-body'));
+  buttons.forEach((btn,i) => {
+    btn.disabled = true;
+    const o = item.options[i], mark = btn.querySelector('.mark');
+    if (o.correct){ btn.classList.add('correct'); if(mark) mark.innerHTML = `<span class="grid h-7 w-7 place-items-center rounded-full bg-emerald-700 text-white">${checkIcon()}</span>`; }
+    else if (i === index){ btn.classList.add('wrong'); if(mark) mark.innerHTML = `<span class="grid h-7 w-7 place-items-center rounded-full bg-red-700 text-white">${crossIcon()}</span>`; }
+    else btn.classList.add('dim');
+  });
+  let gained = 0;
+  if (ok){
+    gained = 100 + Math.round(speedRun.timeLeft*5);
+    speedRun.score += gained; speedRun.correct++;
+    playSound('correct'); vibrate(26);
+  } else {
+    speedRun.hearts = Math.max(0, speedRun.hearts - 1);
+    playSound('wrong'); vibrate([45,60,45]);
+  }
+  recordMistake(q.id, ok); saveState();
+  $('speed-hearts').innerHTML = heartsHTML();
+  $('speed-score').textContent = speedRun.score;
+  const fb = $('speed-feedback');
+  fb.textContent = ok ? `+${gained} نقطة` : (index === -1 ? 'انتهى الوقت · −1 محاولة' : 'خطأ · −1 محاولة');
+  fb.className = `text-[.72rem] font-black ${ok ? 'text-emerald-700' : 'text-red-800'}`;
+  speedRun.advanceTimer = setTimeout(() => {
+    speedRun.advanceTimer = null;
+    if (speedRun.hearts <= 0){ endSpeed(false); return; }
+    if (speedRun.index >= speedRun.questions.length - 1){ endSpeed(true); return; }
+    speedRun.index++;
+    renderSpeedQuestion();
+    startSpeedTimer();
+  }, 880);
+}
+function stopSpeedTimerOnly(){
+  if (speedRun && speedRun.timer){ clearInterval(speedRun.timer); speedRun.timer = null; }
+}
+function endSpeed(completed){
+  stopSpeed();
+  const improved = speedRun.score > (state.speedBest || 0);
+  state.speedBest = Math.max(state.speedBest || 0, speedRun.score);
+  state.gamesPlayed = (state.gamesPlayed || 0) + 1;
+  saveState();
+  const win = completed && speedRun.hearts > 0;
+  $('gameover-content').innerHTML = `
+   <div class="rounded-[1.9rem] border ${win?'border-emerald-800/30 bg-[#f2f8e9]':'border-red-900/25 bg-[#fdf0e9]'} p-6 text-center shadow-2xl sm:p-9" aria-label="${win?'اكتمل تحدي السرعة':'نهاية اللعبة: نفدت المحاولات'}">
+    <div class="${win?'pop bg-emerald-700':'bg-red-800'} mx-auto grid h-20 w-20 place-items-center rounded-full text-white shadow-lg">
+     ${win
+      ? '<svg width="42" height="42" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 21h8M12 17.5V21M7 4h10v5.5a5 5 0 0 1-10 0Z"/><path d="M7 6H3.8v2.2A4.2 4.2 0 0 0 8 12.4M17 6h3.2v2.2a4.2 4.2 0 0 1-4.2 4.2"/></svg>'
+      : '<svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21a9 9 0 1 0-8.6-6.4"/><path d="m8.8 8.8 6.4 6.4M15.2 8.8l-6.4 6.4"/></svg>'}
+    </div>
+    <p class="mt-4 text-[.69rem] font-black uppercase tracking-[.2em] ${win?'text-emerald-900':'text-red-900'}">${win?'تحدي مكتمل':'نهاية اللعبة · Game Over'}</p>
+    <h1 class="mt-2 font-kufi text-[1.72rem] font-bold leading-tight text-forest-950 sm:text-[2rem]">${win?'أنهيت عاصفة الامتحان!':'نفدت المحاولات الثلاث'}</h1>
+    <p class="mx-auto mt-2.5 max-w-md text-[.78rem] font-semibold leading-6 text-stone-600">${win?'حافظت على محاولاتك حتى السؤال الأخير. سرعة ودقة في آن واحد.':'لا بأس · كل خطأ أُضيف إلى دفتر المراجعة. راجعه ثم أعد المحاولة.'}</p>
+    <div class="mx-auto mt-4 grid max-w-md grid-cols-3 gap-2 text-center" aria-label="إحصائيات التحدي">
+     <span class="rounded-2xl bg-white/80 p-2.5"><b class="font-kufi text-lg">${speedRun.score}</b><small class="block text-[.6rem] font-bold text-stone-500">نقطة</small></span>
+     <span class="rounded-2xl bg-white/80 p-2.5"><b class="font-kufi text-lg">${speedRun.correct}/12</b><small class="block text-[.6rem] font-bold text-stone-500">صحيحة</small></span>
+     <span class="rounded-2xl bg-white/80 p-2.5"><b class="font-kufi text-lg">${state.speedBest}</b><small class="block text-[.6rem] font-bold text-stone-500">أفضل رصيد</small></span>
+    </div>
+    ${improved && speedRun.score>0 ? '<p class="mt-2.5 text-[.72rem] font-black text-terra-dark">★ رقم قياسي جديد في تحدي السرعة</p>' : ''}
+    <div class="mt-5 grid gap-2.5 sm:grid-cols-2">
+     <button id="speed-retry" class="h-12 rounded-xl bg-forest-950 font-kufi text-[. eightrem] font-bold text-parchment-50 transition hover:bg-forest-700" style="font-size:.8rem">حاول مرة أخرى</button>
+     <button id="gameover-map" class="h-12 rounded-xl border border-[#b99a5d]/45 bg-white font-extrabold text-forest-950 transition hover:bg-parchment-100">عودة إلى الخريطة</button>
+    </div>
+    <button id="gameover-review" class="mt-2.5 h-11 w-full rounded-xl border border-red-900/20 bg-red-50 font-extrabold text-red-950 transition hover:bg-red-100">راجع دفتر الأخطاء · ${state.mistakes.length}</button>
+   </div>`;
+  showScreen('gameover');
+  $('speed-retry').addEventListener('click', () => { playSound('click'); startSpeed(); });
+  $('gameover-map').addEventListener('click', () => { playSound('click'); showScreen('map'); });
+  $('gameover-review').addEventListener('click', () => { playSound('click'); openReview(); });
+  if (win){ confetti(); playSound('win'); } else playSound('lose');
+}
+
+/* ═══════════ المكتبة ═══════════ */
+function renderLibrary(){
+  $('library-content').innerHTML = `
+   <div class="mb-3.5 grid gap-2.5 sm:grid-cols-3" aria-label="قواعد ذهبية">
+    <div class="rounded-2xl border border-forest-800/20 bg-[#eaf5ef] p-3"><strong class="text-[.73rem] text-forest-950">1 · حدّد الإطار</strong><p class="mt-1 text-[.66rem] leading-5">لكل جواب: الزمان، المكان، الأطراف، ثم الحدث.</p></div>
+    <div class="rounded-2xl border border-terra/25 bg-[#fbecd9] p-3"><strong class="text-[.73rem] text-terra-dark">2 · استخرج من الوثيقة</strong><p class="mt-1 text-[.66rem] leading-5">لا تكتفِ بالحفظ؛ فسّر العبارة واربطها بالسياق.</p></div>
+    <div class="rounded-2xl border border-gold/45 bg-[#fff5bb] p-3"><strong class="text-[.73rem] text-[#684a13]">3 · سبب ← نتيجة</strong><p class="mt-1 text-[.66rem] leading-5">اختم كل فقرة بعبارة تربط الحدث بأثره.</p></div>
+   </div>
+   ${CHAPTERS.map((ch,idx) => `
+    <details class="group mb-2.5 rounded-2xl border border-[#cfb271]/40 bg-white/75" ${idx===0?'open':''}>
+     <summary class="flex items-center justify-between gap-3 px-3.5 py-3 sm:px-4" aria-label="افتح أو أغلق ملخص ${ch.short}">
+      <span class="font-kufi text-[.8rem] font-bold text-forest-950 sm:text-[.9rem]">${ch.no}. ${ch.title}</span>
+      <svg class="chev flex-none text-terra-dark" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+     </summary>
+     <div class="border-t border-dashed border-[#c9a968]/40 px-3.5 py-3 sm:px-4">
+      <ul class="space-y-1.5 text-[.72rem] leading-6 sm:text-[.76rem]">${ch.summary.map(s => `<li>• ${s}</li>`).join('')}</ul>
+      <p class="mt-2.5 rounded-xl bg-red-50 px-3 py-2 text-[.68rem] font-bold leading-5 text-red-950"><b>خطأ شائع:</b> ${ch.pitfall}</p>
+     </div>
+    </details>`).join('')}
+   <details class="mb-2.5 rounded-2xl border border-[#cfb271]/40 bg-white/75">
+    <summary class="flex items-center justify-between gap-3 px-3.5 py-3 sm:px-4"><span class="font-kufi text-[.8rem] font-bold text-forest-950 sm:text-[.9rem]">جدول المقارنة · الحماية / الانتداب / الاحتلال</span><svg class="chev flex-none text-terra-dark" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary>
+    <div class="overflow-x-auto border-t border-dashed border-[#c9a968]/40 px-3.5 py-3 sm:px-4">
+     <table class="w-full min-w-[540px] text-right text-[.69rem] sm:text-[.73rem]">
+      <caption class="sr-only">مقارنة بين أنظمة السيطرة الاستعمارية</caption>
+      <thead><tr class="text-forest-950"><th class="border-b-2 border-gold/50 p-2.5">النظام</th><th class="border-b-2 border-gold/50 p-2.5">الأساس</th><th class="border-b-2 border-gold/50 p-2.5">أمثلة</th><th class="border-b-2 border-gold/50 p-2.5">السلطة الفعلية</th></tr></thead>
+      <tbody>
+       <tr><td class="border-b border-stone-200 p-2.5 font-extrabold">الحماية</td><td class="border-b border-stone-200 p-2.5">معاهدة مع دولة قائمة</td><td class="border-b border-stone-200 p-2.5">المغرب 1912 · تونس 1881</td><td class="border-b border-stone-200 p-2.5">المقيم العام</td></tr>
+       <tr><td class="border-b border-stone-200 p-2.5 font-extrabold">الانتداب</td><td class="border-b border-stone-200 p-2.5">قرار عصبة الأمم 1922</td><td class="border-b border-stone-200 p-2.5">سوريا ولبنان (فرنسا) · العراق وفلسطين وشرق الأردن (بريطانيا)</td><td class="border-b border-stone-200 p-2.5">المندوب السامي</td></tr>
+       <tr><td class="p-2.5 font-extrabold">الاحتلال المباشر</td><td class="p-2.5">غزو عسكري وإدارة مباشرة</td><td class="p-2.5">مصر 1882 · الجزائر 1830</td><td class="p-2.5">سلطة الاحتلال</td></tr>
+      </tbody>
+     </table>
+    </div>
+   </details>
+   <details class="rounded-2xl border border-[#cfb271]/40 bg-white/75">
+    <summary class="flex items-center justify-between gap-3 px-3.5 py-3 sm:px-4"><span class="font-kufi text-[.8rem] font-bold text-forest-950 sm:text-[.9rem]">امتداد إثرائي · الكفاح الوطني بالمغرب</span><svg class="chev flex-none text-terra-dark" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary>
+    <p class="border-t border-dashed border-[#c9a968]/40 px-3.5 py-3 text-[.72rem] leading-7 sm:px-4 sm:text-[.76rem]">الثورة الريفية بقيادة محمد بن عبد الكريم الخطابي (1921–1926) ومعركة أنوال، ثم الظهير البربري 1930 وما تلاه من كتلة العمل الوطني 1933 والحزب الوطني 1937، فوثيقة 11 يناير 1944، ونفي محمد الخامس في غشت 1953، وعودته في نونبر 1955، ثم إنهاء الحماية الفرنسية في 2 مارس 1956 والإسبانية في 7 أبريل 1956.</p>
+   </details>`;
+}
+function openLibrary(){
+  renderLibrary();
+  const m = $('library-modal');
+  m.classList.remove('hidden'); m.classList.add('flex'); m.setAttribute('aria-hidden','false');
+  document.body.classList.add('overflow-hidden');
+  playSound('flip');
+  const close = $('library-close'); if (close) close.focus();
+}
+function closeLibrary(){
+  const m = $('library-modal');
+  m.classList.add('hidden'); m.classList.remove('flex'); m.setAttribute('aria-hidden','true');
+  document.body.classList.remove('overflow-hidden');
+}
+
+/* ═══════════ دفتر الأخطاء ═══════════ */
+function openReview(){
+  renderReview();
+  const m = $('review-modal');
+  m.classList.remove('hidden'); m.classList.add('flex'); m.setAttribute('aria-hidden','false');
+  document.body.classList.add('overflow-hidden');
+  playSound('flip');
+  const close = $('review-close'); if (close) close.focus();
+}
+function closeReview(){
+  const m = $('review-modal');
+  m.classList.add('hidden'); m.classList.remove('flex'); m.setAttribute('aria-hidden','true');
+  document.body.classList.remove('overflow-hidden');
+  if (activeScreen === 'map') renderMap();
+}
+function renderReview(){
+  const items = state.mistakes.map(id => QUESTION_BY_ID[id]).filter(Boolean);
+  $('review-content').innerHTML = items.length ? `
+   <p class="mb-2.5 text-[.72rem] font-bold text-stone-600">${items.length} بطاقة تحتاج مراجعة · أجب عنها صحيحة في أي محطة أو في عاصفة الامتحان لتختفي تلقائيا</p>
+   <ul class="space-y-2.5">${items.map(q => `
+    <li class="rounded-2xl border border-red-900/15 bg-white p-3">
+     <span class="text-[.62rem] font-extrabold text-terra-dark">${q.chapter}</span>
+     <strong class="mt-1 block text-[.76rem] leading-6 text-forest-950">${q.q}</strong>
+     <p class="mt-1.5 text-[.71rem] font-extrabold text-emerald-900">الجواب الصحيح: ${q.options[q.correct]}</p>
+     <p class="mt-1 text-[.68rem] leading-5 text-stone-600">${q.why}</p>
+     <button data-master="${q.id}" class="mt-2 h-9 rounded-full border border-emerald-800/25 bg-emerald-50 px-3 text-[.66rem] font-extrabold text-emerald-950 transition hover:bg-emerald-100" aria-label="أزل هذه البطاقة بعد إتقانها">أتقنتها · أزلها</button>
+    </li>`).join('')}</ul>`
+   : `<div class="py-9 text-center"><div class="mx-auto grid h-14 w-14 place-items-center rounded-full bg-emerald-100 text-emerald-800">${checkIcon()}</div><h3 class="mt-3 font-kufi text-[1.05rem] font-bold text-forest-950">دفترك نظيف!</h3><p class="mt-1.5 text-[.73rem] font-semibold text-stone-500">لا توجد أخطاء مسجلة. واصل إنجاز المحطات أو جرّب عاصفة الامتحان.</p></div>`;
+  $$('button[data-master]', $('review-content')).forEach(btn => btn.addEventListener('click', () => {
+    state.mistakes = state.mistakes.filter(id => id !== btn.getAttribute('data-master'));
+    saveState(); playSound('correct'); renderReview(); updateHeader();
+    toast('أُزيلت البطاقة من دفتر الأخطاء');
+  }));
+}
+
+/* ═══════════ مسح التقدم ═══════════ */
+function openReset(){
+  const m = $('reset-modal');
+  m.classList.remove('hidden'); m.classList.add('flex'); m.setAttribute('aria-hidden','false');
+  document.body.classList.add('overflow-hidden');
+  $('reset-cancel').focus();
+}
+function closeReset(){
+  const m = $('reset-modal');
+  m.classList.add('hidden'); m.classList.remove('flex'); m.setAttribute('aria-hidden','true');
+  document.body.classList.remove('overflow-hidden');
+}
+function confirmReset(){
+  const keepName = $('player-name').value.trim();
+  state = defaultState(); state.name = keepName;
+  try { localStorage.removeItem(SAVE_KEY); } catch (err) {}
+  saveState();
+  closeReset();
+  run = null; finalRun = null; speedRun = null;
+  playSound('flip');
+  toast('تم مسح النجوم والنتائج ودفتر الأخطاء');
+  showScreen('map');
+}
+
+/* ═══════════ الأحداث العامة ═══════════ */
+$('home-btn').addEventListener('click', () => { playSound('click'); showScreen('home'); });
+$('start-btn').addEventListener('click', () => {
+  const typed = $('player-name').value.trim();
+  state.name = typed || 'رحّال المعرفة';
+  if (!typed) $('player-name').value = state.name;
+  saveState(); playSound('win'); showScreen('map');
+  toast(`أهلا ${state.name} · اختر محطة للانطلاق`);
+});
+$('player-name').addEventListener('input', e => { state.name = e.target.value.trim(); saveState(); });
+$('speed-home').addEventListener('click', () => { const t=$('player-name').value.trim(); if(t){state.name=t;saveState();} startSpeed(); });
+$('library-home').addEventListener('click', openLibrary);
+$('library-top').addEventListener('click', openLibrary);
+$('library-open-map').addEventListener('click', openLibrary);
+$('library-close').addEventListener('click', () => { playSound('click'); closeLibrary(); });
+$('library-modal').addEventListener('click', e => { if (e.target.hasAttribute('data-close-library')) closeLibrary(); });
+$('review-open').addEventListener('click', openReview);
+$('review-close').addEventListener('click', () => { playSound('click'); closeReview(); });
+$('review-modal').addEventListener('click', e => { if (e.target.hasAttribute('data-close-review')) closeReview(); });
+$('reset-open').addEventListener('click', () => { playSound('click'); openReset(); });
+$('reset-cancel').addEventListener('click', () => { playSound('click'); closeReset(); });
+$('reset-confirm').addEventListener('click', confirmReset);
+$('reset-modal').addEventListener('click', e => { if (e.target.hasAttribute('data-close-reset')) closeReset(); });
+$('speed-start-map').addEventListener('click', startSpeed);
+$('mini-quit').addEventListener('click', () => { playSound('click'); openBrief(currentChapterId); });
+$('mini-skip').addEventListener('click', () => startQuiz(true));
+$('quiz-quit').addEventListener('click', () => { playSound('click'); toast('غادرت الاختبار · لم تُحفظ نتيجة هذه المحاولة'); showScreen('map'); });
+$('lifeline-btn').addEventListener('click', useLifeline);
+$('sound-toggle').addEventListener('click', () => {
+  soundOn = !soundOn;
+  try { localStorage.setItem(SOUND_KEY, soundOn ? 'on' : 'off'); } catch (err) {}
+  renderSoundButton();
+  if (soundOn) playSound('correct');
+  toast(soundOn ? 'المؤثرات الصوتية تعمل' : 'تم كتم المؤثرات الصوتية');
+});
+
+document.addEventListener('keydown', e => {
+  const modalOpen = !$('library-modal').classList.contains('hidden') || !$('review-modal').classList.contains('hidden') || !$('reset-modal').classList.contains('hidden');
+  if (e.key === 'Escape'){
+    if (!$('library-modal').classList.contains('hidden')){ closeLibrary(); return; }
+    if (!$('review-modal').classList.contains('hidden')){ closeReview(); return; }
+    if (!$('reset-modal').classList.contains('hidden')){ closeReset(); return; }
+  }
+  if (modalOpen) return;
+  const tag = (document.activeElement && document.activeElement.tagName || '').toLowerCase();
+  if (tag === 'input' || tag === 'textarea' || tag === 'select') return;
+  const num = ['1','2','3','4'].indexOf(e.key);
+  if (activeScreen === 'quiz' && run){
+    if (!run.answered && num >= 0){
+      const btn = $('quiz-body').querySelector(`button[data-opt="${num}"]`);
+      if (btn && !btn.disabled){ e.preventDefault(); chooseQuizOption(num); }
+    } else if (run.answered && e.key === 'Enter'){ e.preventDefault(); nextQuizQuestion(); }
+  } else if (activeScreen === 'speed' && speedRun && !speedRun.answered && num >= 0){
+    const btn = $('speed-body').querySelector(`button[data-speed-opt="${num}"]`);
+    if (btn && !btn.disabled){ e.preventDefault(); speedAnswer(num); }
+  } else if (activeScreen === 'final' && finalRun && num >= 0){
+    const btn = $('final-body').querySelector(`button[data-final-opt="${num}"]`);
+    if (btn){ e.preventDefault(); finalRun.answers[finalRun.index] = num; playSound('flip'); renderFinalQuestion(); }
+  } else if (activeScreen === 'final' && finalRun && e.key === 'Enter'){ e.preventDefault(); finalNext(); }
+});
+
+/* ═══════════ الإقلاع ═══════════ */
+renderSoundButton();
+renderHome();
+updateHeader();
+showScreen('home');
+</script>
+</body>
+</html>
